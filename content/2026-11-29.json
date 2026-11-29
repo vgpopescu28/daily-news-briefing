@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-29",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-11-29T09:00:00+02:00",
+  "summary": {
+    "spotlight": "Russia and Ukraine traded major strikes as the war's pressure on energy systems and civilians persisted. In the Middle East, a reported mine strike on a tanker near Hormuz and renewed fighting in Yemen kept shipping and regional-security risk elevated, while Gaza's humanitarian conditions worsened.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of November 29 in Romania. No fresh Romania-only development met the inclusion threshold; Reddit entries are public-attention signals, not independent reporting."
+  },
+  "featured_story": {
+    "category": "ukraine-war",
+    "tone": "ukraine",
+    "label": "Top Story",
+    "headline": "At least 10 reported killed as Russia and Ukraine trade large-scale strikes",
+    "summary": "Russian attacks killed at least 10 people in Ukraine, while Moscow said it intercepted a near-record number of Ukrainian drones, according to AP. The exchange came as both sides continued targeting infrastructure and military assets far from the front line.",
+    "why_it_matters": "The scale and geographic reach of the attacks underline how the war is continuing to endanger civilians and critical systems even as diplomacy remains unresolved.",
+    "countries": ["Ukraine", "Russia"],
+    "sources": [{"name": "AP", "url": "https://apnews.com/article/7b90073462b64e1936285ec6bcf62cd2"}]
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Long-range attacks and the resulting pressure on people and infrastructure remain central to the conflict.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {"label": "Air attacks", "headline": "Russia and Ukraine strike energy infrastructure as attacks kill 10", "summary": "Al Jazeera reported that Russian and Ukrainian forces struck energy infrastructure while a new wave of attacks killed at least 10 people. Claims from both sides reflect an increasingly reciprocal campaign against assets away from the battlefield.", "why_it_matters": "Damage to power and other civilian infrastructure compounds hardship as winter approaches and raises the cost of sustaining the war.", "countries": ["Ukraine", "Russia"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]},
+        {"label": "Crimea", "headline": "Ukraine keeps pressure on the bridge linking Russia to occupied Crimea", "summary": "Ukraine's earlier drone and missile operation damaged the road section of the Kerch Bridge, a key military and civilian link between Russia and occupied Crimea, AP reported. Kyiv has signalled that it intends to keep targeting the crossing.", "why_it_matters": "The bridge has outsized military and symbolic importance, so continuing attacks can force Russia to divert air-defence and logistics resources.", "countries": ["Ukraine", "Russia"], "sources": [{"name": "AP", "url": "https://apnews.com/article/df4b867cf8f70e88843d8fefea5d643c"}]},
+        {"label": "Diplomacy", "headline": "Pressure grows for a clearer path in Ukraine negotiations", "summary": "Public debate around the U.S. role in Ukraine talks intensified after officials and lawmakers raised concerns about who should shape any prospective settlement. No comprehensive agreement has been announced.", "why_it_matters": "Ukraine's security, European involvement and territorial questions remain the core obstacles to a durable deal.", "countries": ["Ukraine", "Russia", "United States", "European Union"], "sources": [{"name": "Time", "url": "https://time.com/article/2026/11/26/trump-warns-putin-russia-to-pull-back-military-aggression-europe-ukraine-war/"}]}
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East & Red Sea",
+      "description": "Fighting, humanitarian risk and threats to navigation remain closely connected across the region.",
+      "kicker": "Regional Escalation",
+      "tone": "conflict",
+      "stories": [
+        {"label": "Hormuz", "headline": "Iranian navy says tanker hit a mine and caught fire east of Hormuz", "summary": "Iran's navy said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz, Al Jazeera reported. The incident came amid continuing regional fighting and heightened concern for commercial navigation.", "why_it_matters": "Any further disruption near Hormuz can rapidly affect shipping costs, energy flows and diplomatic efforts to contain the conflict.", "countries": ["Iran", "Global"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]},
+        {"label": "Gaza", "headline": "Doctors Without Borders condemns strike that killed two Gaza clinic staff", "summary": "Doctors Without Borders said an Israeli strike near one of its clearly marked Gaza City clinics killed two watchmen, AP reported. Israel's military did not provide an immediate public account in the report.", "why_it_matters": "The deaths highlight the danger facing aid workers and the fragility of already limited medical access in Gaza.", "countries": ["Palestinian Territories", "Israel"], "sources": [{"name": "AP", "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4"}]},
+        {"label": "Yemen", "headline": "Houthi attacks and Saudi-led strikes sustain escalation in Yemen", "summary": "A strike in Sanaa wounded at least 15 people, according to Houthi authorities, while the Saudi-led coalition reported intercepting a cruise missile aimed at Riyadh and conducting operations in Yemen, AP reported.", "why_it_matters": "The continuing exchange increases civilian risk and keeps Saudi infrastructure and Red Sea security in focus.", "countries": ["Yemen", "Saudi Arabia"], "sources": [{"name": "AP", "url": "https://apnews.com/article/088cd858cd7def5c2c2296882e6e5be4"}]},
+        {"label": "Defence pact", "headline": "Pakistan and Turkey pledge support for Saudi Arabia under defence pact", "summary": "Pakistan and Turkey said they would support Saudi Arabia against ongoing Houthi attacks as the three countries met under a trilateral defence pact, AP reported. The agreement treats an attack on one member as an attack on all.", "why_it_matters": "The pledge broadens the diplomatic and potential military consequences of continued attacks on Saudi territory.", "countries": ["Pakistan", "Turkey", "Saudi Arabia", "Yemen"], "sources": [{"name": "AP", "url": "https://apnews.com/article/6c17e4827e5aef3e69f78cdb01d597dc"}]}
+      ]
+    },
+    {
+      "key": "global-affairs",
+      "title": "Global Affairs & Climate",
+      "description": "Violence, displacement and climate-linked shocks are driving urgent humanitarian needs.",
+      "kicker": "World Watch",
+      "tone": "diplomacy",
+      "stories": [
+        {"label": "Myanmar", "headline": "Dozens reported killed in a series of Myanmar air attacks", "summary": "Al Jazeera reported that air attacks hit a wedding party, school, monastery, market and camp for displaced people in Myanmar. The reported toll and full circumstances remain difficult to independently verify because of access constraints.", "why_it_matters": "Strikes on civilian sites deepen the humanitarian crisis and underscore the lack of protection for displaced communities.", "countries": ["Myanmar"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]},
+        {"label": "Flooding", "headline": "El Niño floods force rescues and evacuations in Peru and Ecuador", "summary": "Heavy rains linked to El Niño have forced evacuations and rescues in Peru and Ecuador, Al Jazeera reported. Ecuador has recorded at least 34 deaths since August and forecasters expect more rain.", "why_it_matters": "The floods show how repeated extreme weather events are overwhelming infrastructure and emergency capacity across the region.", "countries": ["Peru", "Ecuador"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]},
+        {"label": "Food security", "headline": "UN agencies warn of worsening hunger hotspots in Southern Africa and Central America", "summary": "The FAO and World Food Programme warned that El Niño has put Southern Africa and Central America's Dry Corridor among places where acute food insecurity could worsen between December and May, the UN said.", "why_it_matters": "The warning gives governments and aid agencies a narrow window to pre-position assistance before seasonal conditions deteriorate.", "countries": ["Southern Africa", "Central America"], "sources": [{"name": "United Nations", "url": "https://www.un.org/sg/en/content/sg/briefing-notes/2026-11-27/noon-briefing"}]},
+        {"label": "Migration", "headline": "Two die as hundreds of migrants reach Greek islands in 48 hours", "summary": "Two people died and hundreds were rescued or reached Greek islands including Crete and Gavdos in less than two days, according to coastguard figures reported by Al Jazeera.", "why_it_matters": "The arrivals underscore persistent risk on Mediterranean routes and the need for reliable rescue capacity.", "countries": ["Greece", "European Union"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]}
+      ]
+    },
+    {
+      "key": "economy-science",
+      "title": "Economy & Science",
+      "description": "European growth worries and a space-station supply launch shape the wider economic and science agenda.",
+      "kicker": "Economic Watch",
+      "tone": "economy",
+      "stories": [
+        {"label": "France", "headline": "France enters a technical recession after revised GDP data", "summary": "Revised official data showed France's economy contracted more than initially estimated in the third quarter, leaving it in a technical recession after consecutive declines, Reuters reported.", "why_it_matters": "Weakness in the euro zone's second-largest economy complicates budget choices and can weigh on wider European demand.", "countries": ["France", "European Union"], "sources": [{"name": "Reuters via StreetInsider", "url": "https://www.streetinsider.com/Reuters/France%2Bin%2Btechnical%2Brecession%2Bafter%2Bquarterly%2Brevisions/27405098.html"}]},
+        {"label": "Aviation", "headline": "Hormuz disruption pushes another airline to halt flights", "summary": "Norse Atlantic has ended flights amid fuel costs and operational pressure linked to the Iran war and disruption around the Strait of Hormuz, Al Jazeera reported.", "why_it_matters": "Aviation is an early indicator of how a regional energy shock can spread into consumer travel and international trade.", "countries": ["Norway", "Iran", "Global"], "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/"}]},
+        {"label": "Space", "headline": "NASA and partners prepare a cargo mission to the International Space Station", "summary": "NASA, Northrop Grumman and SpaceX continued preparations for the CRS-25 mission carrying scientific investigations, supplies and equipment to the International Space Station, with launch targeted for November 29.", "why_it_matters": "Regular cargo missions are essential to sustaining the station's research programme and international operations.", "countries": ["United States", "International"], "sources": [{"name": "NASA", "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/"}]}
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {"label": "Ukraine discussion", "headline": "Crimean Bridge reports draw intense attention on r/worldnews", "summary": "A r/worldnews post about reports that President Volodymyr Zelenskyy ordered further action against the Crimean Bridge drew more than 13,000 upvotes in a public Reddit feed. The thread is an indicator of attention, not confirmation of the underlying report.", "why_it_matters": "The reaction shows the enduring symbolic weight of the bridge and global interest in Ukraine's long-range campaign.", "countries": ["Ukraine", "Russia"], "score": "13.5k+", "comments": "500+ comments", "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y7s8eu/reddit_intelligence_feed_20261128_1800_utc/"}]},
+        {"label": "Economic discussion", "headline": "French recession becomes a prominent Reddit economics topic", "summary": "Posts about France entering recession appeared across r/economics and r/worldnews in the public Reddit feed. The discussion reflects concern about European growth, while the underlying data should be read through primary statistics and established reporting.", "why_it_matters": "High engagement illustrates how national growth data can quickly become a broader political and market narrative.", "countries": ["France", "European Union"], "score": "2.3k+", "comments": "900+ comments", "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y7s8eu/reddit_intelligence_feed_20261128_1800_utc/"}]}
+      ]
+    }
+  ]
+}
