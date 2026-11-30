@@ -1,0 +1,243 @@
+{
+  "date": "2026-11-30",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-11-30T09:00:00+02:00",
+  "summary": {
+    "spotlight": "Claims of new mine strikes in the Strait of Hormuz and a U.S. strike on an alleged Iranian mine-laying vessel put shipping risk back at the centre of the Iran war. Spain's election shifted one of Europe's largest countries to the right, while Ukraine, Gaza and Myanmar remained acute civilian-security crises.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of November 30 in Romania. Reddit entries are public-attention signals, not independent reporting."
+  },
+  "featured_story": {
+    "category": "middle-east-crisis",
+    "tone": "conflict",
+    "label": "Top Story",
+    "headline": "U.S. says it destroyed Iranian mine-laying vessel as Hormuz danger deepens",
+    "summary": "The U.S. military said it destroyed an Iranian sea drone that was laying mines in the Strait of Hormuz after Iran said three more vessels caught fire after mine strikes. Iran's foreign minister said a two-day proposal to reopen the strait and begin negotiations remained on the table, but reported indirect talks had made no new progress.",
+    "why_it_matters": "Hormuz is a pivotal energy and shipping chokepoint, so even contested or short-lived disruptions can reverberate through fuel markets, freight and diplomacy.",
+    "countries": ["Iran", "United States", "Global"],
+    "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"}]
+  },
+  "sections": [
+    {
+      "key": "middle-east-crisis",
+      "title": "Middle East & Red Sea",
+      "description": "Navigation risk, stalled diplomacy and Gaza's uncertain security arrangements are moving together.",
+      "kicker": "Regional Escalation",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Diplomacy",
+          "headline": "Iran says its proposal to reopen Hormuz remains on the table",
+          "summary": "Foreign Minister Abbas Araghchi said there had been no new development in indirect contacts with the United States, but Tehran's proposal for a two-day reopening of the strait followed by negotiations remained available. The statement came as reports of mine incidents and military action multiplied.",
+          "why_it_matters": "The gap between a diplomatic offer and continued attacks shows how fragile any route to restoring safe navigation remains.",
+          "countries": ["Iran", "United States", "Global"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit"}]
+        },
+        {
+          "label": "Gaza",
+          "headline": "Israel approves pilot entry of foreign forces to help disarm Hamas",
+          "summary": "Israel approved a pilot entry of foreign forces into Gaza linked to an effort to disarm Hamas, Al Jazeera reported. The proposal appears against a backdrop of stalled postwar arrangements and continuing humanitarian strain.",
+          "why_it_matters": "Any external-security role would be a consequential test of whether the long-discussed international component of Gaza's transition can take shape.",
+          "countries": ["Israel", "Palestinian Territories"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]
+        },
+        {
+          "label": "Currency",
+          "headline": "Iranian currency reaches another record low amid regional war pressure",
+          "summary": "Iran's currency hit another record low, according to an AP regional roundup that also reported a U.S. strike on an Iranian naval drone. The deterioration adds domestic economic pressure to the military and diplomatic crisis.",
+          "why_it_matters": "Currency stress can make the conflict more politically costly inside Iran and heighten the economic stakes of prolonged disruption.",
+          "countries": ["Iran", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/3c8ad3d80773d80de6ed5968ae912c75"}]
+        }
+      ]
+    },
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Mass drone exchanges and pressure on air defence and power systems continue ahead of winter.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Air attacks",
+          "headline": "Attacks kill at least six as Russia says it downed more than 1,000 drones",
+          "summary": "At least six people were reported killed in attacks in Ukraine and Russia, while Moscow said it had intercepted more than 1,000 Ukrainian drones. Local officials also reported a death and injuries in Russia's Belgorod border region.",
+          "why_it_matters": "The scale of the exchange illustrates how long-range drones are expanding the war's human and infrastructure costs well beyond the front line.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea"}]
+        },
+        {
+          "label": "Air defence",
+          "headline": "Zelenskyy presses partners on interceptor deliveries after energy damage",
+          "summary": "President Volodymyr Zelenskyy said Ukraine was seeking clear timelines for air-defence interceptors and described serious electricity and water problems in several regions after Russian strikes. He said the front remained difficult but stable.",
+          "why_it_matters": "Ukraine's ability to protect energy systems and population centres depends heavily on keeping air-defence supplies flowing through winter.",
+          "countries": ["Ukraine", "Russia", "Norway"],
+          "sources": [{"name": "Office of the President of Ukraine", "url": "https://www.president.gov.ua/en/news/ochikuyu-na-vechir-dopovid-po-raketah-i-zroblenih-sogodni-ur-107569"}]
+        },
+        {
+          "label": "Sanctions",
+          "headline": "Ukraine targets Russian drone and robotic-system suppliers with sanctions",
+          "summary": "Ukraine announced sanctions on Russian developers and manufacturers of drones and robotic systems, as well as suppliers accused of helping sanctioned military enterprises evade restrictions. The measures come as both sides rely more heavily on unmanned systems.",
+          "why_it_matters": "Constraining component supply chains is becoming as central to the conflict as battlefield air defences and long-range strikes.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [{"name": "Office of the President of Ukraine", "url": "https://www.president.gov.ua/en/news/all?date-from=29-11-2025&date-to=29-11-2026&page=1"}]
+        }
+      ]
+    },
+    {
+      "key": "europe-politics",
+      "title": "Europe & Political Change",
+      "description": "Spain's election and Swiss vote show how domestic politics is reshaping European policy choices.",
+      "kicker": "European Shift",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "Spain election",
+          "headline": "Spain's Popular Party and Vox secure a parliamentary majority",
+          "summary": "With nearly all votes counted, Spain's conservative Popular Party was projected to win 134 seats and Vox 52, enough together for 186 seats. Prime Minister Pedro Sánchez conceded defeat, leaving negotiations over a possible right-wing government ahead.",
+          "why_it_matters": "A PP-Vox arrangement could alter Spanish positions on migration, climate policy, Palestine and defence spending while strengthening the far right's influence in Europe.",
+          "countries": ["Spain", "European Union"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"}]
+        },
+        {
+          "label": "Switzerland",
+          "headline": "Swiss voters back looser arms-export rules for Western partners",
+          "summary": "Swiss voters approved an easing of arms-export rules for Western partners, AP reported. The result follows a long-running debate over how neutrality should apply while European governments support Ukraine.",
+          "why_it_matters": "The vote may expand the practical scope for Swiss defence-industry participation in Western supply chains despite the country's neutral tradition.",
+          "countries": ["Switzerland", "Ukraine", "Europe"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/b8922fa3c149e88220398332bcce50e0"}]
+        },
+        {
+          "label": "East Asia",
+          "headline": "China prepares to host Kim Jong Un on a state visit",
+          "summary": "North Korean leader Kim Jong Un is set to visit China, AP reported, after years in which Pyongyang had prioritized closer ties with Russia. Observers see the visit as part of North Korea's effort to shore up economic and strategic cooperation with Beijing.",
+          "why_it_matters": "The meeting could recalibrate the regional balance among China, North Korea and Russia as the Ukraine war's longer-term trajectory remains uncertain.",
+          "countries": ["China", "North Korea", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/d9b01e30b718a21fc57fc0971faea288"}]
+        }
+      ]
+    },
+    {
+      "key": "global-humanitarian",
+      "title": "Global Humanitarian Watch",
+      "description": "Conflict, displacement and extreme weather are continuing to put civilians at risk.",
+      "kicker": "Civilian Impact",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "Myanmar",
+          "headline": "Opposition groups say Myanmar airstrikes killed more than 70 people",
+          "summary": "Opposition groups said Myanmar military airstrikes killed more than 70 people, including in attacks that hit a school and Buddhist monastery compound during a religious ceremony. The reported toll could rise and remains difficult to independently verify because of limited access.",
+          "why_it_matters": "The reports underscore the continued vulnerability of civilians and displacement sites in a conflict with few effective protections.",
+          "countries": ["Myanmar"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/e4d4d09af55efd4dda796f193ec01cea"}]
+        },
+        {
+          "label": "Haiti",
+          "headline": "El Salvador's Bukele threatens Haitian gangs over missing technicians",
+          "summary": "El Salvador's President Nayib Bukele told Haitian gang members to surrender and return missing technicians, warning of consequences if they did not. The statement followed gang-related violence around Port-au-Prince.",
+          "why_it_matters": "The episode highlights the regional spillover of Haiti's security collapse and the hazards facing civilian and technical workers.",
+          "countries": ["Haiti", "El Salvador"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]
+        },
+        {
+          "label": "Food and shelter",
+          "headline": "UN agencies warn that winter is worsening shortages in Gaza",
+          "summary": "The International Organization for Migration and World Food Programme warned that funding shortfalls and access restrictions were threatening Gaza aid operations as winter deepened pressure on vulnerable families. They said food and shelter assistance faced major constraints.",
+          "why_it_matters": "Winter exposure and disrupted aid access can turn a fragile humanitarian situation into a faster-moving public-health crisis.",
+          "countries": ["Palestinian Territories"],
+          "sources": [{"name": "United Nations", "url": "https://www.un.org/unispal/document/winter-hits-gaza-hard-as-food-and-shelter-aid-runs-short-iom-and-wfp-warn/"}]
+        }
+      ]
+    },
+    {
+      "key": "economy-energy",
+      "title": "Economy & Energy",
+      "description": "Oil uncertainty and weak factory data are reinforcing a cautious global growth outlook.",
+      "kicker": "Market Watch",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "China",
+          "headline": "China's factory activity stays in contraction in November",
+          "summary": "China's official manufacturing purchasing managers' index came in at 49.4 in November, up from 49.3 in October but still below the 50-point threshold that separates growth from contraction. Weak domestic demand and higher production costs remained a drag.",
+          "why_it_matters": "Persistent factory weakness in the world's second-largest economy can weigh on commodity demand, trade and wider Asian growth.",
+          "countries": ["China"],
+          "sources": [{"name": "Reuters via TradingView", "url": "https://www.tradingview.com/markets/world-economy/news/"}]
+        },
+        {
+          "label": "OPEC+",
+          "headline": "Major OPEC+ producers end meeting without announcing 2027 targets",
+          "summary": "Major OPEC+ members concluded a meeting without disclosing production targets for 2027, AP reported. The group had previously kept output steady for November and December as war-related supply risks complicated the market outlook.",
+          "why_it_matters": "Uncertainty over future output leaves energy markets especially sensitive to fresh disruption around the Gulf and Russia.",
+          "countries": ["Saudi Arabia", "Russia", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa"}]
+        },
+        {
+          "label": "Oil",
+          "headline": "Oil outlook remains pulled between Gulf attacks and surplus concerns",
+          "summary": "Oil prices have eased in recent weeks despite the Iran war and attacks on shipping, as Gulf exports have risen and markets expect a crude surplus in 2027, Reuters reported. The tension leaves prices vulnerable to abrupt moves when security conditions shift.",
+          "why_it_matters": "The divergence between physical-security risk and supply expectations is a key reason energy prices remain volatile rather than moving in one direction.",
+          "countries": ["Global", "Iran", "Saudi Arabia"],
+          "sources": [{"name": "Reuters via Gulf Times", "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/11/30/business-20261130-1-1795989924.pdf?ts=1795989924"}]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Severe cold and National Day preparations are the most immediate domestic signals.",
+      "kicker": "Local Focus",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Weather",
+          "headline": "Strong winds and exceptional cold prompt a nationwide weather alert",
+          "summary": "Strong winds damaged cars in Bucharest and a code yellow alert covered Romania for exceptional cold and overnight frost, according to Radio Romania International. Forecast lows were expected to fall to minus 18 degrees Celsius in some areas.",
+          "why_it_matters": "The conditions raise immediate transport, power-demand and public-safety risks, particularly for vulnerable people and exposed infrastructure.",
+          "countries": ["Romania"],
+          "sources": [{"name": "Radio Romania International", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-29-2026-id1088947.html"}]
+        },
+        {
+          "label": "National Day",
+          "headline": "Bucharest prepares National Day parade with Allied participation",
+          "summary": "Romania's defence ministry said more than 300 personnel from Allied countries would join over 2,000 Romanian personnel in the December 1 military parade in Bucharest. The display is set to include 130 pieces of equipment and 45 aircraft.",
+          "why_it_matters": "The multinational presence is a visible reminder of Romania's role on NATO's eastern flank at a time of heightened regional-security concern.",
+          "countries": ["Romania", "NATO"],
+          "sources": [{"name": "Radio Romania International", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/november-29-2026-id1088947.html"}]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Ukraine discussion",
+          "headline": "Autonomous-combat report becomes r/worldnews' highest-engagement item",
+          "summary": "A r/worldnews post claiming Ukraine carried out the first reported autonomous combat mission with an AI-powered unmanned system drew about 2,442 upvotes and 133 comments in a public Reddit feed. The thread reflects attention to the claim, not independent confirmation of it.",
+          "why_it_matters": "The discussion shows how quickly reported battlefield uses of autonomous systems can become a wider public concern.",
+          "countries": ["Ukraine", "Russia"],
+          "score": "2.4k+",
+          "comments": "133",
+          "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y8tcyd/reddit_intelligence_feed_20261130_0000_utc/"}]
+        },
+        {
+          "label": "Spain discussion",
+          "headline": "Spain's election result draws heavy r/worldnews discussion",
+          "summary": "A r/worldnews post on the Popular Party's election win and potential Vox-backed majority drew about 924 upvotes and 240 comments in a public Reddit feed. The engagement signals interest in the political shift rather than independently verifying the result.",
+          "why_it_matters": "The response tracks broader concern about the far right's expanding leverage in European national politics.",
+          "countries": ["Spain", "European Union"],
+          "score": "924+",
+          "comments": "240",
+          "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y8tcyd/reddit_intelligence_feed_20261130_0000_utc/"}]
+        }
+      ]
+    }
+  ]
+}
