@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-02",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-12-02T09:00:00+02:00",
+  "summary": {
+    "spotlight": "Middle East oil exports are still moving, but through increasingly fragile workarounds around the Strait of Hormuz. Ukraine began the day assessing another large Russian attack on Kyiv while diplomatic envoys tried to revive a path to ending the war; China’s new robot-export controls add a fresh technology-security fault line.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of December 2 in Romania. Reddit entries are public-attention signals, not independent reporting."
+  },
+  "featured_story": {
+    "category": "middle-east-crisis",
+    "tone": "conflict",
+    "label": "Top Story",
+    "headline": "Middle East oil still moves, but Hormuz workarounds remain vulnerable to escalation",
+    "summary": "Substantial volumes of Middle East oil are still reaching markets through U.S.-escorted tankers in the Strait of Hormuz and pipelines that bypass it, AP reported. Analysts caution that these arrangements are costly and cannot indefinitely substitute for normal shipping through the waterway.",
+    "why_it_matters": "The durability of these routes will shape oil prices, inflation expectations and the risk that another regional escalation becomes a global economic shock.",
+    "countries": ["Iran", "United States", "Global"],
+    "sources": [{"name": "AP", "url": "https://apnews.com/article/a91bc13d2af0266fc0dcfb4344165481"}]
+  },
+  "sections": [
+    {
+      "key": "middle-east-crisis",
+      "title": "Middle East & Gaza",
+      "description": "Iran, shipping risk and Gaza’s humanitarian and political future remain connected.",
+      "kicker": "Regional Escalation",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Iran diplomacy",
+          "headline": "Trump says Washington is not seeking an agreement with Iran",
+          "summary": "President Donald Trump said the United States was not looking for an agreement with Iran, according to Al Jazeera, after Qatar and Pakistan said they were working to revive negotiations. The comments come while shipping and military risks remain high around the Gulf.",
+          "why_it_matters": "The gap between mediation efforts and Washington’s public posture keeps the prospect of renewed escalation high.",
+          "countries": ["United States", "Iran", "Qatar", "Pakistan"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/"}]
+        },
+        {
+          "label": "Gaza aid",
+          "headline": "WHO warns fuel shortages could halt life-saving operations in Gaza",
+          "summary": "The World Health Organization’s chief warned that fuel shortages could shut down life-saving health operations in Gaza, as reported by Al Jazeera. The warning follows continuing concerns over aid access and the condition of displaced civilians.",
+          "why_it_matters": "Fuel is essential for hospitals, water systems and humanitarian logistics, so shortages can quickly turn into a wider civilian emergency.",
+          "countries": ["Palestinian Territories", "Israel"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/"}]
+        },
+        {
+          "label": "Stabilization force",
+          "headline": "Gaza ceasefire overseers brief Trump and the UN on first stabilization-force steps",
+          "summary": "Senior officials overseeing the U.S.-brokered Gaza ceasefire briefed President Trump and the United Nations after Israel agreed to allow the first deployment of an international stabilization force, AP reported. Uganda and Morocco have been discussed as possible troop contributors.",
+          "why_it_matters": "The plan is an early test of whether the ceasefire can develop into a functioning security and reconstruction framework.",
+          "countries": ["Palestinian Territories", "Israel", "United States", "Morocco", "Uganda"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/ad677780bf755628174b988c788afc92"}, {"name": "AP", "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"}]
+        }
+      ]
+    },
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "A major strike on Kyiv and cautious diplomacy sharpen the winter stakes.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Kyiv strike",
+          "headline": "Russian drones and missiles damage the UK ambassador’s residence in Kyiv",
+          "summary": "Russia’s drone and missile attacks on Kyiv and other Ukrainian cities killed six people, wounded dozens and damaged the UK ambassador’s residence, AP reported. Ukrainian officials said the attack involved a large mix of ballistic missiles, cruise missiles and drones.",
+          "why_it_matters": "The strike underlines the threat to civilians and diplomatic infrastructure as Ukraine enters another winter of attacks on cities and power systems.",
+          "countries": ["Ukraine", "Russia", "United Kingdom"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/d5fbe5175ca3b5deb4baa7a6e61319d5"}]
+        },
+        {
+          "label": "Negotiations",
+          "headline": "Trump envoy tells senators Russia wants a route to end the Ukraine war",
+          "summary": "A Trump envoy told senators in a private briefing that Russia intends to find a way to end its war in Ukraine, AP reported, while acknowledging that talks have made little progress in stopping the fighting.",
+          "why_it_matters": "The briefing is a signal that Washington is still probing a diplomatic track even as battlefield attacks continue.",
+          "countries": ["Ukraine", "Russia", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/aa7684a961364bdc64522beede7dcbb6"}]
+        },
+        {
+          "label": "Air defence",
+          "headline": "Ukraine’s need for interceptors remains acute ahead of feared grid attacks",
+          "summary": "President Volodymyr Zelenskyy has warned of a possible major Russian attack on Ukraine’s power grid and urged partners to provide more air-defence supplies, especially Patriot interceptors, AP reported last week. The December 1 strike reinforces that warning.",
+          "why_it_matters": "Air-defence stockpiles will be critical to civilian resilience and energy security during winter.",
+          "countries": ["Ukraine", "Russia", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/122f7f187eea20d4d2b659692b4c4f1e"}]
+        }
+      ]
+    },
+    {
+      "key": "global-law-politics",
+      "title": "Global Law & Politics",
+      "description": "Courts and coalition politics are affecting how accountability and power are contested.",
+      "kicker": "Institutions",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "International justice",
+          "headline": "Duterte’s defence rejects crimes-against-humanity charges at the ICC",
+          "summary": "Lawyers for former Philippine President Rodrigo Duterte argued at the International Criminal Court that killings tied to his anti-drug crackdown should not be prosecuted as crimes against humanity, AP reported. The case is testing the court’s ability to pursue a former head of state over a domestic campaign of violence.",
+          "why_it_matters": "The proceedings have implications for accountability in the Philippines and for the reach of international criminal justice.",
+          "countries": ["Philippines", "Netherlands"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/0894ae45d90087239c1db69a69f5a415"}]
+        },
+        {
+          "label": "Israel politics",
+          "headline": "Eisenkot advances coalition talks after speaking with Trump about Iran",
+          "summary": "Israeli opposition leader Gadi Eisenkot reached coalition agreements with Naftali Bennett and Yair Lapid, Al Jazeera reported, as he works to form a government. Trump separately said he and Eisenkot were on the same wavelength on Iran.",
+          "why_it_matters": "Israel’s governing outcome could affect choices on Iran, Gaza and regional diplomacy.",
+          "countries": ["Israel", "United States"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/"}, {"name": "AP", "url": "https://apnews.com/article/858cc414150f2b9197cdc28c7e804a08"}]
+        },
+        {
+          "label": "South Sudan",
+          "headline": "South Sudan’s first scheduled election faces conflict and logistical obstacles",
+          "summary": "South Sudan is scheduled to hold its first election since independence on December 22, but opposition leaders and observers have flagged legal, security and logistical barriers, AP reported. The vote follows repeated postponements and continued fighting in parts of the country.",
+          "why_it_matters": "A credible vote could be a major milestone, while a disputed or unsafe process risks deepening an already severe humanitarian crisis.",
+          "countries": ["South Sudan"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/3a72362c73baaae10ae57bdf086b2df0"}]
+        }
+      ]
+    },
+    {
+      "key": "technology-trade",
+      "title": "Technology & Trade",
+      "description": "China’s restrictions show strategic competition spreading from chips into advanced robotics.",
+      "kicker": "Strategic Competition",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "Robotics controls",
+          "headline": "China imposes export licensing on advanced legged and wheeled robots",
+          "summary": "China announced export controls for some high-performance legged and wheeled robots with potential military uses, requiring exporters to obtain licences from December 29, AP reported. The measures cover certain robot dogs and other machines that meet specified performance thresholds.",
+          "why_it_matters": "The move extends technology competition beyond chips and AI software into hardware with civilian and military applications.",
+          "countries": ["China", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/5c50feae62b29f1343907cf921716242"}]
+        },
+        {
+          "label": "U.S.-China",
+          "headline": "China rebukes Washington over warning to U.S. companies",
+          "summary": "China accused the United States of smearing its business environment after the Trump administration warned American firms of growing risks in China, AP reported. The exchange follows a series of restrictions and countermeasures tied to technology and national security.",
+          "why_it_matters": "Official risk warnings can reshape investment decisions and accelerate supply-chain diversification.",
+          "countries": ["China", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/ef2babf045090e4be4df2f24b42e9b6b"}]
+        },
+        {
+          "label": "Energy market",
+          "headline": "OPEC+ members leave 2027 production targets undisclosed amid shipping disruption",
+          "summary": "Major OPEC+ members ended a meeting without disclosing 2027 production targets while citing attacks on energy infrastructure and disruption to maritime routes, AP reported. The group said it would keep monitoring the situation.",
+          "why_it_matters": "Uncertainty over supply policy compounds the risk premium created by disruption around the Strait of Hormuz.",
+          "countries": ["Saudi Arabia", "Russia", "Iraq", "Kuwait", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/e5c80bd54ebd8c28e051ccdc209a0baa"}]
+        }
+      ]
+    },
+    {
+      "key": "climate-environment",
+      "title": "Climate & Environment",
+      "description": "Warming permafrost is becoming a concrete fiscal and infrastructure challenge.",
+      "kicker": "Long-Term Risk",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "Permafrost",
+          "headline": "Alaska confronts a multibillion-dollar bill from thawing ground",
+          "summary": "Thawing permafrost is damaging roads, buildings and other infrastructure in Alaska, creating a multibillion-dollar challenge, AP reported. The impacts are arriving faster than many local systems were designed to absorb.",
+          "why_it_matters": "The story shows how climate change is translating into immediate public-finance and infrastructure decisions, not only long-term projections.",
+          "countries": ["United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/e34dff055054d66616960074e5f80c4a"}]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "A Bulgaria visit and major cultural event put regional ties and civic life in focus.",
+      "kicker": "Local Focus",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Black Sea diplomacy",
+          "headline": "Bulgaria’s president visits Bucharest for talks with Nicușor Dan",
+          "summary": "Bulgarian President Iliana Iotova is making an official visit to Romania on Wednesday, the Presidential Administration announced. Romania and Bulgaria are expected to discuss cooperation on navigation safety, EU external borders and security on NATO’s eastern flank.",
+          "why_it_matters": "Bilateral coordination has growing practical importance as Black Sea security and regional transport links face sustained pressure.",
+          "countries": ["Romania", "Bulgaria"],
+          "sources": [{"name": "AGERPRES", "url": "https://agerpres.ro/english/"}, {"name": "Radio Romania International", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-1-2026-id1089384.html"}]
+        },
+        {
+          "label": "Culture",
+          "headline": "Bucharest’s Gaudeamus Book Fair opens for its 2026 edition",
+          "summary": "The Bucharest edition of the Gaudeamus Book Fair runs from December 2 to 6, Radio Romania International reported. The event brings publishers, authors and readers together at the start of the holiday season.",
+          "why_it_matters": "The fair is one of Romania’s major annual public-culture gatherings and a visible marker of the domestic calendar after National Day.",
+          "countries": ["Romania"],
+          "sources": [{"name": "Radio Romania International", "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-1-2026-id1089384.html"}]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Ukraine discussion",
+          "headline": "Ukraine’s reported autonomous combat mission remains a high-engagement topic",
+          "summary": "A public Reddit intelligence feed listed a r/worldnews discussion about Ukraine’s reported first autonomous combat mission using artificial intelligence, with roughly 2,442 upvotes and 133 comments. The engagement measures public attention, not independent verification of the underlying claim.",
+          "why_it_matters": "The thread illustrates the strong interest in how autonomy and AI may reshape warfare.",
+          "countries": ["Ukraine", "Russia"],
+          "score": "2,442+",
+          "comments": "133",
+          "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y8tcyd/reddit_intelligence_feed_20261130_0000_utc/"}]
+        },
+        {
+          "label": "Caribbean security",
+          "headline": "Reported U.S. strike on an alleged drug boat draws r/worldnews attention",
+          "summary": "The same public feed tracked a r/worldnews post about a reported U.S. military strike that killed six people on an alleged drug boat in the Caribbean Sea, with roughly 753 upvotes and 183 comments. The engagement signal does not establish the underlying facts.",
+          "why_it_matters": "The discussion shows how quickly cross-border security claims can spread beyond specialist audiences.",
+          "countries": ["United States", "Caribbean"],
+          "score": "753+",
+          "comments": "183",
+          "sources": [{"name": "Reddit intelligence feed", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1y9vjdn/reddit_intelligence_feed_20261201_0600_utc/"}]
+        }
+      ]
+    }
+  ]
+}
