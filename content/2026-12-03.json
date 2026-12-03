@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-03",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-12-03T09:00:00+02:00",
+  "summary": {
+    "spotlight": "A large Russian attack on Kyiv and Kharkiv has pushed the war's civilian toll and the risk of a broader confrontation back to the centre of the agenda. Elsewhere, Gaza's frail transition plan, Sudan's weakening diplomatic track and sharper U.S.-China competition are testing international institutions at the same time.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of December 3 in Romania. Reddit entries are public-attention signals, not independent reporting."
+  },
+  "featured_story": {
+    "category": "ukraine-war",
+    "tone": "ukraine",
+    "label": "Top Story",
+    "headline": "Russian strikes kill civilians in Kyiv and Kharkiv as NATO warns of wider-war risks",
+    "summary": "Russian attacks on Kyiv and Kharkiv killed at least 14 people, Ukrainian officials said, in a renewed assault on urban areas approaching the fifth year of the full-scale war. At a NATO meeting in Brussels, U.S. Secretary of State Marco Rubio warned that the conflict could spread in ways that would pose almost unimaginable dangers.",
+    "why_it_matters": "The attacks combine an immediate humanitarian emergency with a strategic question for Europe and the United States: how to prevent the war from widening while sustaining Ukraine's defences.",
+    "countries": ["Ukraine", "Russia", "United States", "NATO"],
+    "sources": [
+      {"name": "AP", "url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc"},
+      {"name": "Reuters via Just Security", "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"}
+    ]
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Mass strikes and alliance diplomacy keep the risk to civilians and the European security order acute.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Mass attack",
+          "headline": "Kyiv and Kharkiv absorb another major Russian assault",
+          "summary": "AP reported that Russian attacks on the two cities killed at least 14 people. Al Jazeera separately reported that Ukraine said Russia launched a massive wave of drones while Moscow said it had intercepted hundreds of Ukrainian drones.",
+          "why_it_matters": "The exchange shows how both sides are sustaining long-range operations even as diplomacy remains unresolved.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [
+            {"name": "AP", "url": "https://apnews.com/article/5f9fcd99992f6305a0a738c6a37637cc"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack"}
+          ]
+        },
+        {
+          "label": "NATO diplomacy",
+          "headline": "Rubio tells NATO partners the war could spill into a broader conflict",
+          "summary": "At the NATO foreign-ministers meeting, Rubio said the Russia-Ukraine war carried alarming signs that it could metastasize beyond its current boundaries, Reuters reported. NATO Secretary-General Mark Rutte said the alliance remains deliberately ambiguous about its Article 5 threshold.",
+          "why_it_matters": "The remarks put deterrence, air defence and allied unity at the centre of the next phase of support for Ukraine.",
+          "countries": ["Ukraine", "Russia", "United States", "Belgium"],
+          "sources": [{"name": "Reuters via Just Security", "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"}]
+        },
+        {
+          "label": "Diplomatic damage",
+          "headline": "Germany's embassy area in Kyiv is hit during the latest wave",
+          "summary": "Reuters reported that a Russian drone exploded outside the German embassy in central Kyiv, damaging nearby buildings and cars during the wider attack. The report said the city has faced increasingly disruptive bombardment and long blackouts since late summer.",
+          "why_it_matters": "Damage near diplomatic premises underscores how attacks on cities can directly affect Ukraine's foreign partners as well as civilians.",
+          "countries": ["Ukraine", "Russia", "Germany"],
+          "sources": [{"name": "Reuters", "url": "https://new.streetinsider.com/Reuters/Russian%2Bstrike%2Bkills%2Bsix%2Bat%2BKharkiv%2Bbus%2Bstation%2C%2BZelenskiy%2Bdemands%2Bsanctions/27423805.html"}]
+        }
+      ]
+    },
+    {
+      "key": "middle-east-gaza",
+      "title": "Middle East & Gaza",
+      "description": "Gaza's proposed international force, West Bank violence and the Iran conflict remain interlinked risks.",
+      "kicker": "Regional Pressure",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Gaza transition",
+          "headline": "Ugandan and Moroccan troops are discussed for Gaza stabilization effort",
+          "summary": "AP reported that Israel said troops from Uganda and Morocco could enter Gaza as part of a proposed effort to disarm Hamas under the U.S. ceasefire plan. The plan remains fragile while violence and humanitarian needs continue.",
+          "why_it_matters": "A credible security arrangement is central to whether the ceasefire can move from an agreement on paper toward recovery and governance.",
+          "countries": ["Palestinian Territories", "Israel", "Uganda", "Morocco", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3"}]
+        },
+        {
+          "label": "West Bank",
+          "headline": "Pope condemns attacks on West Bank churches as coalition talks advance in Israel",
+          "summary": "Pope Leo XIV condemned attacks by Israeli settlers on West Bank churches, AP reported. The same AP update said opposition leader Gadi Eisenkot had reached agreements with parties in his bloc as he tries to form a government before the deadline.",
+          "why_it_matters": "Religious-site violence adds to the pressure on any incoming Israeli government to address security and rule-of-law concerns alongside regional policy.",
+          "countries": ["Israel", "Palestinian Territories", "Vatican City"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/90dd8746db1111bc9d1837ef0ed12fbd"}]
+        },
+        {
+          "label": "Iran conflict review",
+          "headline": "AP-obtained military report examines fatal Iranian drone attack in Kuwait",
+          "summary": "An Army report obtained by AP said the military made every effort to prevent deaths from an Iranian drone attack at Kuwait's Port Shuaiba, while soldiers interviewed by AP said prior warnings about the site's defences had not been taken seriously enough.",
+          "why_it_matters": "The findings raise questions about force protection as the Iran conflict continues to expose U.S. and allied facilities across the region.",
+          "countries": ["Kuwait", "Iran", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/08057c4d0fdfc445a58ecf3ba923d4bd"}]
+        }
+      ]
+    },
+    {
+      "key": "sudan-humanitarian",
+      "title": "Sudan & Humanitarian Risk",
+      "description": "A diplomatic setback compounds severe civilian need in Sudan and other conflict-affected countries.",
+      "kicker": "Humanitarian Watch",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "Peace diplomacy",
+          "headline": "UAE exits U.S.-led Sudan peace group, citing lack of consensus",
+          "summary": "The United Arab Emirates withdrew from the four-country group set up to help end Sudan's war, AP reported. The remaining members are the United States, Saudi Arabia and Egypt, while the conflict between Sudan's army and the Rapid Support Forces continues.",
+          "why_it_matters": "The departure removes a major regional actor from a key diplomatic channel at a moment when access and ceasefire efforts are already weak.",
+          "countries": ["Sudan", "United Arab Emirates", "United States", "Saudi Arabia", "Egypt"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/51875c3eaf00c36b7ec17e75d6cc60e4"}]
+        },
+        {
+          "label": "Hunger outlook",
+          "headline": "UN agencies warn hunger is set to deepen in 16 countries",
+          "summary": "The UN's food agencies warned that hunger could worsen over the next six months in 16 countries, with Sudan and Yemen among those facing the gravest danger, AP reported. The warning cites conflict, high fuel costs and reduced aid as overlapping pressures.",
+          "why_it_matters": "The forecast is a reminder that deteriorating security and weaker humanitarian funding can translate rapidly into broader food crises.",
+          "countries": ["Sudan", "Yemen", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/819ca5f619621b6f3b7ca8ba66b65762"}]
+        }
+      ]
+    },
+    {
+      "key": "asia-technology",
+      "title": "Asia & Strategic Technology",
+      "description": "China's diplomatic and military-technology posture is drawing renewed scrutiny.",
+      "kicker": "Strategic Competition",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "China-North Korea",
+          "headline": "Xi and Kim pledge closer China-North Korea ties during Beijing visit",
+          "summary": "North Korean leader Kim Jong Un said relations with China were his country's primary strategic task during his first state visit to Beijing, according to BBC reporting summarized by Just Security. The visit comes as Pyongyang has also deepened military ties with Russia.",
+          "why_it_matters": "Closer Beijing-Pyongyang alignment could complicate diplomacy over North Korea and reshape the balance among China, Russia and U.S. allies in Asia.",
+          "countries": ["China", "North Korea", "Russia"],
+          "sources": [{"name": "BBC via Just Security", "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"}]
+        },
+        {
+          "label": "Space security",
+          "headline": "Pentagon says China tested a new space-based weapon",
+          "summary": "The Pentagon said China tested a new space-based weapon and is developing capabilities it considers a threat to U.S. national-security interests, BBC reporting said. Space is increasingly treated by major powers as a potential warfighting domain.",
+          "why_it_matters": "The claim highlights how strategic competition is extending from Earth-based systems to satellites and the infrastructure they support.",
+          "countries": ["China", "United States"],
+          "sources": [{"name": "BBC via Daily Briefing", "url": "https://dailybrief.joaotome.com/"}]
+        },
+        {
+          "label": "Business climate",
+          "headline": "Washington warns U.S. companies of growing risks in China",
+          "summary": "The Trump administration issued a warning to American companies operating in China, saying recent actions by Beijing made it increasingly risky for firms to comply with U.S. laws, AP reported. China has rejected similar criticism of its business environment.",
+          "why_it_matters": "Official risk warnings can influence investment, compliance decisions and the pace of supply-chain diversification.",
+          "countries": ["United States", "China"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9"}]
+        }
+      ]
+    },
+    {
+      "key": "climate-economy",
+      "title": "Climate & Economy",
+      "description": "A record temperature anomaly shows the scale of climate risk already reaching the present.",
+      "kicker": "Global Systems",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "Climate data",
+          "headline": "November global heat anomaly exceeds levels models expected later in the decade",
+          "summary": "Earth's average temperature in November reached more than 2.05 degrees Celsius above the pre-industrial baseline, according to Copernicus data reported by AP. The anomaly was far above the previous November record and reflected both human-driven warming and a major El Niño.",
+          "why_it_matters": "The data underscores that climate extremes are arriving sooner than many systems and budgets were designed to handle.",
+          "countries": ["Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/f5329672cbf8c7b881f7ec31d4137597"}]
+        },
+        {
+          "label": "Market exposure",
+          "headline": "Nvidia faces congressional scrutiny over China chip sales",
+          "summary": "Nvidia chief executive Jensen Huang faced questions from U.S. lawmakers about chip sales to China and related national-security concerns, according to reports collected by the Jordan Times. The scrutiny is part of a wider debate about advanced semiconductors and strategic competition.",
+          "why_it_matters": "Pressure on one of the world's most valuable technology companies shows how export policy and security concerns can become market-moving issues.",
+          "countries": ["United States", "China"],
+          "sources": [{"name": "Jordan Times", "url": "https://jordantimes.com/jordantimes/uploads/pdf/2026/12/03/-20261203-1.pdf?ts=213829#page=4"}]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Bucharest and Sofia place Black Sea security at the forefront of bilateral talks.",
+      "kicker": "Local Focus",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Black Sea security",
+          "headline": "Romania and Bulgaria discuss Black Sea security after deadly drone attacks",
+          "summary": "Romanian President Nicușor Dan hosted Bulgarian President Iliana Yotova in Bucharest for talks on Black Sea security, AP reported. The meeting follows a series of deadly drone attacks on commercial vessels linked to Russia's war against Ukraine.",
+          "why_it_matters": "The talks reflect the growing importance of maritime safety, NATO coordination and trade routes for Romania's eastern flank.",
+          "countries": ["Romania", "Bulgaria", "Ukraine", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/85e14020112b6a967279891aaf54fe6a"}]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Ukraine discussion",
+          "headline": "Rubio's warning about wider Ukraine-war risks circulates in r/DeepStateCentrism",
+          "summary": "A r/DeepStateCentrism post shared Reuters reporting on Rubio's warning that the war could spill into a wider conflict. The thread had modest early engagement when checked; it is included as an indication of online attention, not as an independent source.",
+          "why_it_matters": "The discussion reflects a wider public focus on escalation risk beyond the front line.",
+          "countries": ["Ukraine", "Russia", "United States"],
+          "score": "9+",
+          "comments": "Public discussion",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/DeepStateCentrism/comments/1yb7tpg/rubio_warns_of_russiaukraine_war_spillover_with/"}]
+        },
+        {
+          "label": "War tracking",
+          "headline": "r/worldnews live thread tracks Ukraine invasion on day 1,743",
+          "summary": "A r/worldnews live thread collected links and reader discussion about the war, including Ukraine's military updates and reporting on Russian fuel output. Its value is the aggregation of public attention, not verification of any individual claim.",
+          "why_it_matters": "Long-running live threads show how audiences follow an extended conflict through a mix of official claims, reporting and commentary.",
+          "countries": ["Ukraine", "Russia"],
+          "score": "Live thread",
+          "comments": "Ongoing",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/worldnews/comments/1yaolnb/rworldnews_live_thread_russian_invasion_of/"}]
+        }
+      ]
+    }
+  ]
+}
