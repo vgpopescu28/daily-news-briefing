@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-04",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-12-04T09:00:00+02:00",
+  "summary": {
+    "spotlight": "Risk around the Strait of Hormuz is rising again after fresh mine-hit claims, while Russia's latest large strike on Ukraine illustrates the civilian cost of a war approaching its fifth year. Gaza's proposed stabilization force, a looming Horn of Africa hunger emergency and extraordinary climate readings round out a morning defined by pressure on global institutions.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of December 4 in Romania. Reddit entries are public-attention signals, not independent reporting."
+  },
+  "featured_story": {
+    "category": "middle-east-crisis",
+    "tone": "conflict",
+    "label": "Top Story",
+    "headline": "Fresh mine-hit claims keep Strait of Hormuz shipping risk in focus",
+    "summary": "Iran said more tankers had struck sea mines in the Strait of Hormuz despite U.S. military protection, according to Al Jazeera's live reporting. AP's regional update also reported Tehran's claim that a tanker hit a mine, while the proposed Gaza stabilization force remains in early planning.",
+    "why_it_matters": "Disruption in the chokepoint threatens energy flows, freight costs and a wider confrontation even when the underlying claims remain difficult to independently verify.",
+    "countries": ["Iran", "United States", "Oman", "Saudi Arabia"],
+    "sources": [
+      {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"},
+      {"name": "AP", "url": "https://apnews.com/article/be41149543a64bbe6f48dde616505b0d"}
+    ]
+  },
+  "sections": [
+    {
+      "key": "middle-east-crisis",
+      "title": "Middle East Crisis",
+      "description": "Maritime insecurity and Gaza's tentative security plans keep regional escalation at the top of the agenda.",
+      "kicker": "Regional Pressure",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Maritime risk",
+          "headline": "Iran reports further tanker incidents in Hormuz as navigation risks persist",
+          "summary": "Iranian authorities said additional tankers hit sea mines in the Strait of Hormuz, Al Jazeera reported. The claims come amid continuing U.S. protection operations and a broader conflict whose commercial consequences extend beyond the Gulf.",
+          "why_it_matters": "Even unverified incident reports can alter routing, insurance and oil-market expectations in one of the world's most important sea lanes.",
+          "countries": ["Iran", "Oman", "United States"],
+          "sources": [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"}]
+        },
+        {
+          "label": "Gaza force",
+          "headline": "U.S. general says 500 troops could deploy to Gaza within 60 days",
+          "summary": "A U.S. general said an initial contingent of up to 500 troops could deploy within 60 days for the proposed International Stabilization Force, AP reported. The force's first news conference followed the 2025 ceasefire and comes while key operational questions remain unresolved.",
+          "why_it_matters": "The plan tests whether a ceasefire can be converted into a workable security and recovery arrangement without drawing outside forces deeper into the conflict.",
+          "countries": ["Palestinian Territories", "Israel", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/be41149543a64bbe6f48dde616505b0d"}]
+        },
+        {
+          "label": "Force protection",
+          "headline": "Soldiers dispute Army account of a fatal Iranian drone strike in Kuwait",
+          "summary": "AP reported that soldiers' accounts conflicted with an Army finding that it had made every effort to deter an Iranian drone strike on a U.S. command post at a Kuwaiti industrial port. The March attack killed six U.S. soldiers and wounded 35, according to the report.",
+          "why_it_matters": "The dispute raises force-protection questions as U.S. and allied sites remain exposed across the region.",
+          "countries": ["Kuwait", "Iran", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/b59ffacc52283d5c7b6425c2db312230"}]
+        }
+      ]
+    },
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Major strikes underline Ukraine's air-defence pressure and the war's growing civilian toll.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Civilian toll",
+          "headline": "Russian strikes hit a mall and other sites across Ukraine, killing civilians",
+          "summary": "Russian attacks struck a shopping mall and other locations across Ukraine, killing five civilians, AP reported. The outlet said Russia has intensified drone and missile attacks, especially against Ukraine's electricity system, as Kyiv faces air-defence shortages.",
+          "why_it_matters": "Damage to civilian areas and power infrastructure deepens the humanitarian burden as winter conditions tighten.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6"}]
+        },
+        {
+          "label": "Long-range exchange",
+          "headline": "Ukraine launches hundreds of drones as Russia continues attacks on Kyiv",
+          "summary": "Reuters reporting carried by Channel NewsAsia said Ukraine sent hundreds of drones into Russia while Russian attacks again damaged Kyiv. Both sides have stepped up long-range operations as the war grinds on into its fifth year.",
+          "why_it_matters": "The scale of cross-border strikes makes escalation management and infrastructure protection more difficult for both sides and their neighbours.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [{"name": "Reuters via CNA", "url": "https://www.channelnewsasia.com/world/ukraine-hits-russia-hundreds-drones-6601536"}]
+        },
+        {
+          "label": "Security guarantees",
+          "headline": "Zelenskyy presses NATO commander on security guarantees and air defence",
+          "summary": "President Volodymyr Zelenskyy said he discussed specific security-guarantee proposals and a path toward resolving the war with NATO's top commander, according to Reuters reporting shared in a public discussion. Ukraine has also warned of further Russian attacks on bridges and energy infrastructure.",
+          "why_it_matters": "Credible security arrangements and air-defence support are central to Ukraine's ability to withstand attacks and to any eventual settlement.",
+          "countries": ["Ukraine", "Russia", "NATO"],
+          "sources": [{"name": "Reuters", "url": "https://www.reuters.com/world/europe/ukraines-zelenskiy-discusses-security-guarantees-with-top-nato-commander-2026-11-30/"}]
+        }
+      ]
+    },
+    {
+      "key": "diplomacy-humanitarian",
+      "title": "Diplomacy & Humanitarian Risk",
+      "description": "The United Nations faces simultaneous leadership, hunger and funding pressures.",
+      "kicker": "Global Institutions",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "UN leadership",
+          "headline": "Security Council still has no agreement on the next UN secretary-general",
+          "summary": "The Security Council has not agreed on a successor to António Guterres, whose term ends on December 31, AP reported. Repeated straw polls have not produced a candidate acceptable to the council's permanent members.",
+          "why_it_matters": "A leadership vacuum would arrive as the UN is being tested by wars, climate shocks, artificial intelligence governance and funding cuts.",
+          "countries": ["United Nations", "United States", "Russia", "China", "United Kingdom", "France"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/b842a4f55059c60a5853507c109ad259"}]
+        },
+        {
+          "label": "Hunger alert",
+          "headline": "UN seeks $2.8 billion to avert a widening Horn of Africa famine risk",
+          "summary": "UN Secretary-General António Guterres appealed for $2.8 billion to prevent widespread hunger and malnutrition in Sudan, South Sudan and Somalia, AP reported. Conflict, climate shocks and high food prices are compounding the threat.",
+          "why_it_matters": "The appeal identifies a preventable crisis whose effects will spread through displacement, disease and regional instability if funding does not arrive.",
+          "countries": ["Sudan", "South Sudan", "Somalia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/b4951d7afe8d666942bc696c9612f9d3"}]
+        },
+        {
+          "label": "Migration tragedy",
+          "headline": "Senegalese community waits for survivors after a deadly Atlantic migration voyage",
+          "summary": "More than 100 passengers are missing after a boat carrying over 300 people from Senegal ran into trouble en route toward Spain, AP reported. Economic pressure, depleted fish stocks and lack of legal routes are helping drive the risky crossings.",
+          "why_it_matters": "The tragedy connects local economic and climate stress to a broader European migration challenge.",
+          "countries": ["Senegal", "Mauritania", "Spain"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/161c48ac27a606173bf8e9f595758894"}]
+        }
+      ]
+    },
+    {
+      "key": "technology-markets",
+      "title": "Technology & Markets",
+      "description": "AI-chip scrutiny and a sharp crypto decline leave markets focused on technology and policy risk.",
+      "kicker": "Market Pulse",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "AI chips",
+          "headline": "Nvidia's CEO faces Senate questions over China and export-control exposure",
+          "summary": "Nvidia CEO Jensen Huang testified before a Senate committee on national-security concerns and possible export-control violations, AP reported. Huang said advanced Nvidia chips may have reached China through complex supply chains beyond the company's direct customers.",
+          "why_it_matters": "The hearing shows how export controls can reshape corporate risk for companies at the centre of the global AI buildout.",
+          "countries": ["United States", "China"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"}]
+        },
+        {
+          "label": "Market volatility",
+          "headline": "Asian shares slip as bitcoin falls past a two-year low",
+          "summary": "Asian shares fell after uneven U.S. trading, while bitcoin moved below a two-year low, AP reported. Nvidia's swings were a major driver as investors weighed the Senate scrutiny of the company's China business.",
+          "why_it_matters": "The moves show how concentrated technology risk and falling crypto prices can unsettle broader market sentiment.",
+          "countries": ["United States", "China", "Japan", "South Korea"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/241e864d287230b0b68d809d508db46d"}]
+        },
+        {
+          "label": "Energy policy",
+          "headline": "Trump signs U.S. energy-permitting law tied to AI data-centre power demand",
+          "summary": "President Donald Trump signed legislation intended to speed federal approval of energy and infrastructure projects while seeking to prevent AI data centres from increasing consumer power bills, AP reported. He said it could unlock $1.5 trillion in investment.",
+          "why_it_matters": "The law ties the race for AI capacity directly to power-system investment, permitting and household energy costs.",
+          "countries": ["United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/e36c563b6bb8bdb4d8a090db4729a2bc"}]
+        }
+      ]
+    },
+    {
+      "key": "climate-environment",
+      "title": "Climate & Environment",
+      "description": "Exceptional heat and a powerful El Niño intensify the outlook for weather and food-system disruption.",
+      "kicker": "Planet Watch",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "Climate data",
+          "headline": "November heat crosses a level models expected later in the decade",
+          "summary": "The global average temperature in November was more than 2.05 degrees Celsius above the pre-industrial baseline, according to Copernicus data reported by AP. Scientists cited both human-driven warming and an exceptionally strong El Niño.",
+          "why_it_matters": "The reading signals that heat-related stresses on health, infrastructure, ecosystems and food production are arriving faster than many plans assumed.",
+          "countries": ["Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/f5329672cbf8c7b881f7ec31d4137597"}]
+        },
+        {
+          "label": "Weather outlook",
+          "headline": "UN weather agency says record El Niño could persist through March",
+          "summary": "The World Meteorological Organization said the exceptionally strong El Niño is likely to last through March and may extend into May, AP reported. It warned of droughts, floods and long-running economic disruption layered on top of global warming.",
+          "why_it_matters": "Advance warning gives governments a chance to prepare, but also highlights the exposure of already vulnerable communities and supply chains.",
+          "countries": ["Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/61710070bc0a95cc7d2c08d31334972f"}]
+        },
+        {
+          "label": "Energy transition",
+          "headline": "Renewable electricity keeps expanding despite the collapse of climate talks",
+          "summary": "Renewable energy investment continues to grow even after COP31 failed to agree on a fossil-fuel phase-down, AP reported. Cheaper solar, energy-security concerns and national industrial policy are sustaining the shift.",
+          "why_it_matters": "The trend suggests the transition has powerful economic drivers, while also exposing the need for grids, storage and financing to keep pace.",
+          "countries": ["Global", "China", "India"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/a151e4c4ee699cb8a470b3f4e5fabc9f"}]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Romania's Black Sea security agenda is being reinforced by fresh regional concerns.",
+      "kicker": "Local Focus",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "NATO flank",
+          "headline": "Romania asks allies for more counter-drone capabilities after airspace incursions",
+          "summary": "Foreign Minister Dan Neculăescu said Romania is seeking additional counter-drone equipment from NATO partners to respond more effectively to airspace violations, Reuters reported. Romania shares a long border with Ukraine and has faced repeated Russian drone incursions.",
+          "why_it_matters": "Counter-drone capacity has become a practical test of NATO reassurance on the alliance's eastern flank.",
+          "countries": ["Romania", "Ukraine", "Russia", "NATO"],
+          "sources": [{"name": "Reuters via ACTMedia", "url": "https://www.actmedia.eu/daily"}]
+        },
+        {
+          "label": "Black Sea talks",
+          "headline": "Romania and Bulgaria put Black Sea security at the centre of presidential talks",
+          "summary": "Romanian President Nicușor Dan and Bulgarian President Iliana Yotova discussed stronger Black Sea security after deadly drone attacks on commercial vessels linked to Russia's war in Ukraine, AP reported.",
+          "why_it_matters": "The discussions connect regional maritime safety, trade routes and NATO coordination directly to Romania's security interests.",
+          "countries": ["Romania", "Bulgaria", "Ukraine", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/85e14020112b6a967279891aaf54fe6a"}]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Ukraine attention",
+          "headline": "r/worldnews discussion focuses on Kremlin threats linked to Polish air-defence policy",
+          "summary": "A Reddit intelligence feed identified a r/worldnews post about Kremlin threats of symmetrical measures if Poland shoots down Russian missiles over Ukraine as a high-engagement discussion. The item is included as a signal of audience attention, not as an independent account of events.",
+          "why_it_matters": "The thread shows continued public concern about how the war's airspace risks could affect NATO territory.",
+          "countries": ["Poland", "Ukraine", "Russia"],
+          "score": "1.5k+",
+          "comments": "280+",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1yc0qxz/reddit_intelligence_feed_20261203_1800_utc/"}]
+        },
+        {
+          "label": "Markets discussion",
+          "headline": "Reddit users track bitcoin's slide and Nvidia's China scrutiny",
+          "summary": "The same cross-subreddit feed showed sustained discussion of bitcoin's fall and Jensen Huang's comments about Nvidia shares. These threads are useful for understanding what retail audiences are watching, not for validating market claims.",
+          "why_it_matters": "Public attention is clustering around the same technology and crypto risks now influencing professional market coverage.",
+          "countries": ["United States", "China", "Global"],
+          "score": "500+",
+          "comments": "60+",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1yc0qxz/reddit_intelligence_feed_20261203_1800_utc/"}]
+        }
+      ]
+    }
+  ]
+}
