@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-06",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day's most important global signals.",
+  "generated_at": "2026-12-06T09:00:00+02:00",
+  "summary": {
+    "spotlight": "Attacks on tankers near the Strait of Hormuz have renewed concern over a maritime chokepoint already strained by war. Ukraine is again absorbing deadly Russian strikes, while fresh disclosures on AI and encryption are spilling from cyber-security into markets.",
+    "market_mood": "Volatile",
+    "reader_note": "This edition reflects reporting available on the morning of December 6 in Romania. Reddit entries are public-attention signals, not independently verified reporting."
+  },
+  "featured_story": {
+    "category": "middle-east-crisis",
+    "tone": "conflict",
+    "label": "Top Story",
+    "headline": "Tanker attacks near Hormuz deepen risks to Gulf shipping and energy trade",
+    "summary": "British maritime authorities reported attacks on three tankers at anchor east of Fujairah, while Iran's Revolutionary Guards said five tankers had caught fire. The claims have not all been independently verified, but they add to pressure on commercial traffic around the Strait of Hormuz.",
+    "why_it_matters": "Disruption around this strategic waterway can rapidly raise shipping, insurance and energy-market risks far beyond the Gulf.",
+    "countries": ["United Arab Emirates", "Iran", "United States", "Oman"],
+    "sources": [{"name": "AP", "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"}]
+  },
+  "sections": [
+    {
+      "key": "middle-east-crisis",
+      "title": "Middle East Crisis",
+      "description": "Maritime attacks, cross-border fire and Gaza's humanitarian strain remain the region's central risks.",
+      "kicker": "Global Lead",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Shipping security",
+          "headline": "Three tankers are reported attacked east of Fujairah as Iran makes wider fire claims",
+          "summary": "UK Maritime Trade Operations said three tankers at anchor east of Fujairah were attacked, with crew from one vessel taken to hospital. Iran's Revolutionary Guards separately claimed five tankers had exploded, a claim AP said it could not independently verify.",
+          "why_it_matters": "The reports reinforce the vulnerability of merchant shipping in a region crucial to oil flows.",
+          "countries": ["United Arab Emirates", "Iran", "Oman"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/9e75a295d3fb01036a73ab0c8fd96e6c"}]
+        },
+        {
+          "label": "Yemen escalation",
+          "headline": "Houthi strike on a Saudi Red Sea pier prompts retaliatory coalition action",
+          "summary": "A Houthi ballistic missile hit a floating pier at Saudi Arabia's Farasan port, causing limited damage and no reported casualties, according to the Saudi-led coalition. The coalition announced a response and reported strikes on an oil facility in Sanaa.",
+          "why_it_matters": "Escalation on the Red Sea side of the regional conflict adds another route where civilian trade and infrastructure face risk.",
+          "countries": ["Yemen", "Saudi Arabia"],
+          "sources": [{"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"}]
+        },
+        {
+          "label": "Gaza shelters",
+          "headline": "Heavy rain floods Gaza tent camps housing thousands of displaced people",
+          "summary": "Gaza's Government Media Office said heavy rainfall flooded 12 tent camps sheltering more than 4,000 displaced people. The flooding compounds shelter, sanitation and aid-delivery challenges as winter conditions set in.",
+          "why_it_matters": "Weather exposure is becoming an immediate humanitarian danger for people still living in temporary shelters.",
+          "countries": ["Palestinian Territories", "Israel"],
+          "sources": [{"name": "Anadolu Agency", "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-6-2026/4149256"}]
+        }
+      ]
+    },
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Deadly strikes and stalled diplomacy point to another hard winter for Ukraine.",
+      "kicker": "Eastern Flank",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Civilian attacks",
+          "headline": "Russian missiles and drones kill civilians in Kyiv and around Ukraine",
+          "summary": "Ukrainian authorities said Russia used cruise missiles, drones and ballistic weapons in attacks that killed civilians in Kyiv and other areas, including near the Kaniv hydropower plant. The strikes again targeted homes and essential infrastructure as winter begins.",
+          "why_it_matters": "Sustained attacks on cities and energy-linked infrastructure increase civilian hardship and complicate Ukraine's defensive planning.",
+          "countries": ["Ukraine", "Russia"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/c46876006df0b3579938a48d934652c6"}]
+        },
+        {
+          "label": "Peace prospects",
+          "headline": "CIA director says Moscow is unlikely to end the war this winter",
+          "summary": "CIA Director John Ratcliffe said he did not expect Russia to end its war against Ukraine this winter. The assessment came as U.S.-led efforts to revive negotiations remain deadlocked.",
+          "why_it_matters": "The assessment tempers expectations for an early diplomatic breakthrough and points to continued military and economic pressure.",
+          "countries": ["Ukraine", "Russia", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/c94182c9d487e53d61d7f8af4516e247"}]
+        },
+        {
+          "label": "European security",
+          "headline": "Britain's MI6 chief warns of more Russian activity in Europe and cyber disruption",
+          "summary": "The head of Britain's foreign intelligence service warned that Russia was escalating operations in Europe and that states should prepare for broad, complex cyber disruption. She also highlighted the risks from malicious uses of advanced AI.",
+          "why_it_matters": "The warning links the war's military pressure to a wider European resilience challenge across cyber, infrastructure and intelligence domains.",
+          "countries": ["United Kingdom", "Russia", "Europe"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/0bed11c8e8a1962f0fe7afad612bf75e"}]
+        }
+      ]
+    },
+    {
+      "key": "politics-diplomacy",
+      "title": "Politics & Diplomacy",
+      "description": "Election outcomes and foreign-policy choices are reshaping alliances across several regions.",
+      "kicker": "Political Signals",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "U.S. foreign policy",
+          "headline": "Trump defends a foreign policy facing pressure over Iran, Ukraine and Gaza",
+          "summary": "President Donald Trump used a Reagan Library speech to defend his approach to foreign policy while facing questions about the Iran conflict, a Ukraine ceasefire and his Gaza Board of Peace proposal. AP reported that each file remains unresolved.",
+          "why_it_matters": "Washington's ability to turn military and diplomatic initiatives into durable outcomes will shape allied confidence and global risk.",
+          "countries": ["United States", "Iran", "Ukraine", "Israel"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/d8055217703c6269bd35717d3e39a249"}]
+        },
+        {
+          "label": "Gambia election",
+          "headline": "Gambians await presidential results after voting with marbles",
+          "summary": "Voters in Gambia used the country's marble-and-drum voting system to choose a president, with incumbent Adama Barrow seeking a third term. International observers from the EU and ECOWAS monitored a campaign described as relatively peaceful.",
+          "why_it_matters": "The result will test democratic institutions in a country still consolidating after decades of authoritarian rule.",
+          "countries": ["Gambia", "European Union", "ECOWAS"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/83fafad617e61a00124e8229472a4306"}]
+        },
+        {
+          "label": "Spain's political shift",
+          "headline": "Spain's election result energises far-right partners across Europe",
+          "summary": "Far-right leaders across Europe welcomed Spain's election result and looked toward elections elsewhere in 2027. AP noted that the emerging political alignment could affect migration, climate and China policy as well as Europe's approach to Ukraine.",
+          "why_it_matters": "Changes in Spain can influence the balance of power inside the EU at a time of difficult choices on defence and competitiveness.",
+          "countries": ["Spain", "European Union", "Germany"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/1f61ad43e513ab75fb81e943f9236857"}]
+        }
+      ]
+    },
+    {
+      "key": "technology-markets",
+      "title": "Technology & Markets",
+      "description": "New warnings about cryptography are feeding through to policy debates and risk assets.",
+      "kicker": "Digital Shock",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "Encryption research",
+          "headline": "OpenAI and Anthropic disclose AI-found weaknesses in encryption mathematics",
+          "summary": "OpenAI and Anthropic said unreleased AI models had identified weaknesses in some mathematical problems used to protect data online and that they reported the findings to the U.S. government. The companies said the discoveries do not pose an immediate public threat.",
+          "why_it_matters": "The disclosure increases pressure on governments and businesses to prepare for more resilient cryptography without overstating today's risk.",
+          "countries": ["United States", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/bd8ee8d5cfe695f147b2acd85f62b592"}]
+        },
+        {
+          "label": "Crypto sell-off",
+          "headline": "Bitcoin drops below $50,000 as encryption fears rattle cryptocurrency markets",
+          "summary": "Bitcoin fell below $50,000 for the first time in three years as investors reacted to warnings that advances in AI and quantum computing could threaten some encryption systems. AP said the wider crypto market fell below $2 trillion.",
+          "why_it_matters": "The move shows how technical-security news can rapidly affect assets whose value proposition depends on cryptography.",
+          "countries": ["Global", "United States"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd"}]
+        },
+        {
+          "label": "Quantum transition",
+          "headline": "Technology companies back a faster upgrade of critical digital security systems",
+          "summary": "Major technology companies backed a U.S. call to upgrade digital security systems after disclosures affecting some encryption methods. The policy focus is shifting toward inventorying vulnerable systems and adopting post-quantum standards.",
+          "why_it_matters": "Critical infrastructure and financial systems need long implementation lead times, making early migration a resilience issue rather than a one-off software update.",
+          "countries": ["United States", "Global"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf"}]
+        }
+      ]
+    },
+    {
+      "key": "asia-science",
+      "title": "Asia & Science",
+      "description": "A deadly transport disaster in China and new space-science milestones round out the global picture.",
+      "kicker": "Beyond the Frontlines",
+      "tone": "space",
+      "stories": [
+        {
+          "label": "China transport disaster",
+          "headline": "Tunnel fire in southeastern China kills 26 after a truck blaze traps vehicles",
+          "summary": "A truck fire in a tunnel in Ningde, Fujian, trapped vehicles and killed 26 people, according to Chinese state media cited by AP. Authorities detained the truck driver and opened an investigation into the disaster.",
+          "why_it_matters": "The scale of the incident places transport safety and emergency response under renewed scrutiny in one of China's busiest regions.",
+          "countries": ["China"],
+          "sources": [{"name": "AP", "url": "https://apnews.com/article/087df308d73958ecebf6ac71479e2f51"}]
+        },
+        {
+          "label": "Space science",
+          "headline": "NASA prepares to unveil the first images from the Roman Space Telescope",
+          "summary": "NASA says it will reveal the first images from the Nancy Grace Roman Space Telescope on December 7. The agency says the release will demonstrate the observatory's capability for deep, panoramic views of the universe.",
+          "why_it_matters": "Roman is designed to complement other space telescopes with wide-field observations that can advance research on dark energy, exoplanets and cosmic structure.",
+          "countries": ["United States", "Global"],
+          "sources": [{"name": "NASA", "url": "https://www.nasa.gov/"}]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Romania is urging a faster European response to long-term cyber-security risks.",
+      "kicker": "Local Focus",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Digital resilience",
+          "headline": "Romania calls for a faster European transition to quantum-safe encryption",
+          "summary": "Romania has started an experimental shift toward encryption intended to withstand future quantum-computing attacks and is on track for the EU's 2026-2030 timetable, Reuters reported. The digital affairs minister said adoption should accelerate as the security risk grows.",
+          "why_it_matters": "The approach ties Romania's public-sector cyber resilience to a wider European effort to protect sensitive systems before migration becomes harder.",
+          "countries": ["Romania", "European Union"],
+          "sources": [{"name": "Reuters via WSAU", "url": "https://wsau.com/2026/12/04/europes-timeline-for-next-generation-encryption-must-be-sped-up-romanian-minister-says/"}]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "These discussion-led items show public attention rather than independently verified reporting.",
+      "kicker": "Public Signal",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Ukraine attention",
+          "headline": "r/worldnews discussion focuses on reported Russian drones targeting civilians in Zaporizhzhia",
+          "summary": "A public Reddit intelligence feed identified a r/worldnews discussion about reported drone attacks in Zaporizhzhia among the leading engagement items. It is included as an attention signal, not as an independent account of the reported events.",
+          "why_it_matters": "The thread shows that civilian-targeting claims remain a major point of public attention alongside broader war coverage.",
+          "countries": ["Ukraine", "Russia"],
+          "score": "1.6k+",
+          "comments": "30+",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1ye2pg4/reddit_intelligence_feed_20261206_0600_utc/"}]
+        },
+        {
+          "label": "Crypto debate",
+          "headline": "Reddit users debate bitcoin's sharp fall and the AI-encryption narrative",
+          "summary": "The same public feed highlighted high engagement around bitcoin's fall and discussion over whether AI-related encryption fears are justified. The item represents online discussion, not a market forecast or technical assessment.",
+          "why_it_matters": "It captures how a specialised security issue has become a retail-investor conversation almost immediately.",
+          "countries": ["Global"],
+          "score": "1.4k+",
+          "comments": "200+",
+          "sources": [{"name": "Reddit", "url": "https://www.reddit.com/r/LaGazzettadiKyiv/comments/1ye2pg4/reddit_intelligence_feed_20261206_0600_utc/"}]
+        }
+      ]
+    }
+  ]
+}
