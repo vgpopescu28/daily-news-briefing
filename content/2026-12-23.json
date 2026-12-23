@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-23",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-23T09:00:30+02:00",
+  "summary": {
+    "spotlight": "Russian strikes hit Ukrainian cities ahead of planned holiday ceasefires, while US-Israel talks and regional shipping threats keep attention on the Middle East. An exceptional El Niño and new chip export controls carry global implications.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit discussions are included as public-attention signals, not as independent verification."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Russian strikes hit Kyiv and Zaporizhzhia before holiday ceasefire",
+    "summary": "Russian strikes killed six people in Zaporizhzhia and hit buildings in Kyiv on Tuesday, Ukrainian officials said. The attacks came shortly before the first of several planned holiday ceasefires.",
+    "why_it_matters": "The civilian toll underscores how fragile the proposed pauses remain.",
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://malaysia.news.yahoo.com/russia-hits-bridge-ukraines-zaporizhzhia-052357620.html"
+      }
+    ],
+    "category": "ukraine-war",
+    "tone": "ukraine"
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Fighting continues as both sides prepare for planned holiday pauses.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Ukraine reports first successful strike with homegrown ballistic missile",
+          "summary": "President Volodymyr Zelenskyy said a Ukrainian-made ballistic missile struck a Russian military target for the first time. The claim could not be independently verified.",
+          "why_it_matters": "Domestic missile production could alter Ukraine’s ability to conduct long-range strikes.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6780ecf6eed37dc81bbe8c2d88cee46b"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "German police say they thwarted attack on drone supplier",
+          "summary": "German authorities arrested two people in an alleged arson plot targeting a company that makes drone components used in Ukraine. Officials said they were investigating who was behind the plan.",
+          "why_it_matters": "The case highlights concerns about threats to European defense supply chains.",
+          "countries": [
+            "Germany",
+            "Ukraine"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/e81cdca79a157752ec4224092a7be670"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Diplomacy and humanitarian emergencies continue amid regional conflict.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Trump and Israel’s prime minister discuss Iran and Gaza",
+          "summary": "After talks with Israeli Prime Minister Gadi Eisenkot, President Donald Trump said there was no immediate plan for new military action against Iran.",
+          "why_it_matters": "The talks shape regional expectations, though the underlying conflict remains unresolved.",
+          "countries": [
+            "United States",
+            "Israel",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/661aee895953eaab69243c6b619f54e3"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "A fifth child reportedly dies from cold in Gaza",
+          "summary": "Gaza’s Health Ministry said a 12-day-old baby died of hypothermia, the fifth reported cold-related death this winter. France said it sent tents for displaced Palestinians through Kerem Shalom.",
+          "why_it_matters": "Winter conditions are compounding the risks facing displaced families.",
+          "countries": [
+            "Palestinian territories",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b10a84fb9b0d4e5a3e0a7d70a3e9bfd7"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "UN explores safer passage through Strait of Hormuz",
+          "summary": "A UN task force reported progress in talks with Iran on a proposal for safe commercial passage through the Strait of Hormuz, according to a UN spokesperson. Iranian state media separately reported that two tankers had struck mines.",
+          "why_it_matters": "Shipping disruption in the strait threatens energy supplies and maritime crews.",
+          "countries": [
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Attack on Saudi port adds to Red Sea shipping risks",
+          "summary": "Saudi Arabia’s energy ministry said an attack on a pier at Jazan port killed one worker and injured two. UK maritime authorities separately reported that a tanker at the terminal was struck by an unidentified projectile.",
+          "why_it_matters": "Attacks around energy infrastructure put workers and shipping routes at risk.",
+          "countries": [
+            "Saudi Arabia",
+            "Yemen"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Global Affairs",
+      "description": "Humanitarian crises and international institutions demand attention.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Sudan market drone strike kills dozens, aid group says",
+          "summary": "Doctors Without Borders said a drone attack on a market in southwestern Sudan killed 43 people, including 10 children. Sudan’s war has driven a severe humanitarian crisis.",
+          "why_it_matters": "Attacks on civilian gathering places deepen a conflict-driven emergency.",
+          "countries": [
+            "Sudan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f4588a3c3f08d6a562619f0c82bbe310"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "UN Security Council recommends caretaker leader",
+          "summary": "The Security Council recommended senior UN official Catherine Pollard as caretaker secretary-general for January and February after failing to agree on a permanent successor. The recommendation goes to the General Assembly.",
+          "why_it_matters": "The interim arrangement reflects a deadlock among major powers over UN leadership.",
+          "countries": [
+            "Guyana"
+          ],
+          "sources": [
+            {
+              "name": "United Nations",
+              "url": "https://www.un.org/en/node/252067"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Congo families confront deadly Ebola outbreak",
+          "summary": "Congolese government data cited by AP show more than 13,000 infections and about half as many deaths since an Ebola outbreak began in May. Trials of a vaccine and treatment for the Bundibugyo virus are underway.",
+          "why_it_matters": "Disease response is especially difficult in communities also affected by armed conflict.",
+          "countries": [
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/e8a0cd7e193188c028bae3c3f9640e57"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "technology-economy",
+      "title": "Technology & Economy",
+      "description": "Chip controls raise questions for companies and trading partners.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "US Congress passes tighter AI chip export controls",
+          "summary": "Congress passed legislation tightening controls on advanced chip exports and sent it to President Trump, who has not said whether he will sign it. The package also seeks tighter controls on chipmaking equipment.",
+          "why_it_matters": "The decision could reshape semiconductor supply chains and US-China trade.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://ca.marketscreener.com/news/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-ce7959dad881f02d"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Europe objects to reach of US chip equipment bill",
+          "summary": "The European Union and the Netherlands objected to provisions in the US semiconductor legislation that could affect European export controls. The legislation still needs the president’s signature to become law.",
+          "why_it_matters": "The dispute tests coordination between allies over technology and trade policy.",
+          "countries": [
+            "United States",
+            "Netherlands",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/ba1fe950c5155986810fb0067e1c94e3"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "US technology stocks fall as chip restrictions loom",
+          "summary": "The S&P 500 and Nasdaq fell Tuesday after the House passed the export-control package, with semiconductor shares under pressure, Reuters reported.",
+          "why_it_matters": "Investor concern shows the potential commercial impact of tighter chip rules.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://ca.marketscreener.com/news/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-ce7959dad881f02d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "Climate",
+      "description": "An exceptional El Niño is expected to shape weather risks into next year.",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "WMO expects exceptional El Niño to peak around January",
+          "summary": "The World Meteorological Organization says the current El Niño is likely to reach maximum intensity around January 2027 and gradually weaken afterward. Its effects on heat, drought and rainfall may persist beyond the peak.",
+          "why_it_matters": "Governments and communities face continuing weather and food-security risks into 2027.",
+          "countries": [
+            "Global"
+          ],
+          "sources": [
+            {
+              "name": "World Meteorological Organization",
+              "url": "https://public.wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Black Sea security and the 2027 budget are in focus.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "NATO allies send counter-drone equipment to Romania",
+          "summary": "NATO allies have deployed anti-drone equipment to Romania following attacks on ships near its Black Sea coast, a Romanian government source told Reuters. The equipment is expected to become operational in January.",
+          "why_it_matters": "The deployments respond to risks near a NATO border and important shipping routes.",
+          "countries": [
+            "Romania",
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.thestar.com.my/news/world/2026/12/22/nato-allies-deploy-anti-drone-assets-to-romania-as-black-sea-attacks-mount"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Romanian government approves 2027 budget proposal",
+          "summary": "The government approved a draft budget with a deficit target of 5.3% of GDP and projected growth of 1.9%, Radio Romania International reported. The proposal prioritizes investment and limits current spending.",
+          "why_it_matters": "The budget sets the direction for fiscal consolidation and public investment.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Radio Romania International",
+              "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-21-2026-update-id1096844.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Selected discussions show what readers are debating; comments are not independent verification.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Discussion",
+          "headline": "Ukraine live thread follows strikes and holiday ceasefire",
+          "summary": "A worldnews live thread gathers reader discussion and links on the war, including the planned holiday pauses and Ukrainian weapons developments.",
+          "why_it_matters": "It is a public-attention signal; battlefield claims require independent reporting.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yqqpkh/rworldnews_live_thread_russian_invasion_of/"
+            }
+          ]
+        },
+        {
+          "label": "Discussion",
+          "headline": "Readers discuss El Niño’s uncertain regional effects",
+          "summary": "A science community discussion considers the unusually strong El Niño and uncertainty about how its effects will vary by region. The WMO independently expects impacts to persist into 2027.",
+          "why_it_matters": "The discussion illustrates public concern about forecasts rather than establishing scientific findings.",
+          "countries": [
+            "Global"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/science/comments/1yot6nq/a_scientific_analysis_warns_that_a_rapidly/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
