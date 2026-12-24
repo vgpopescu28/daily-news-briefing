@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-24",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-24T08:56:47+02:00",
+  "summary": {
+    "spotlight": "A Christmas ceasefire follows a deadly Russian barrage, while the U.S. and China extend their trade truce. Shipping attacks, public health and Romania’s budget also shape the morning.",
+    "market_mood": "Cautiously positive",
+    "reader_note": "Reddit discussions are public-attention signals, not independent verification or representative polling."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Russian barrage kills 17 before Christmas ceasefire",
+    "summary": "Russian missile and drone attacks killed 17 people across Ukraine on Wednesday, officials said, before the first of three planned holiday ceasefires. A strike also damaged a major Kyiv bridge.",
+    "why_it_matters": "The temporary pause follows heavy attacks on civilian areas and infrastructure.",
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+      }
+    ],
+    "category": "ukraine-war",
+    "tone": "ukraine"
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine and European Security",
+      "description": "The holiday pause begins amid continuing concern about the wider war.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Zelensky proposes extending the holiday ceasefire",
+          "summary": "Ukrainian President Volodymyr Zelensky told Axios that Kyiv had privately proposed extending the holiday pause beyond Orthodox Christmas. He said he had warned President Trump ahead of the Russian barrage.",
+          "why_it_matters": "The proposal tests whether a series of brief pauses can support a longer cessation of fighting.",
+          "countries": [
+            "Ukraine",
+            "Russia",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Western officials suspect Russian sabotage in Serbia plant blasts",
+          "summary": "U.S. and allied intelligence agencies suspect Russian sabotage caused the December 12 explosions at the Prva Iskra explosives plant, two people familiar with preliminary findings told AP. Russia has dismissed allegations of involvement.",
+          "why_it_matters": "The investigation matters for European defense supply chains and Serbia’s ties with Moscow.",
+          "countries": [
+            "Serbia",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f122a833fc614e47035dba7563c57685"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Shipping attacks, Gaza and unrest in Lebanon keep the region under pressure.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Drones hit tankers near Iraq’s Basra port",
+          "summary": "Drones struck oil tankers near Iraq’s southern port of Basra on Wednesday, Iraqi officials said. Iraq plans to send a delegation to Iran to investigate the recent attacks.",
+          "why_it_matters": "Repeated incidents threaten a key export route and complicate relations between Baghdad and Tehran.",
+          "countries": [
+            "Iraq",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Israeli strikes kill three in Gaza",
+          "summary": "Israeli strikes killed three people in Gaza, AP reported, amid continuing concern about civilians and humanitarian conditions.",
+          "why_it_matters": "The deaths highlight the fragility of arrangements intended to halt major fighting.",
+          "countries": [
+            "Israel",
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Hezbollah supporters block roads in Beirut",
+          "summary": "Supporters of Hezbollah blocked roads and clashed with security forces in Beirut as protests against the Lebanese government’s disarmament drive intensified. A Christmas tree in the city center was burned.",
+          "why_it_matters": "The unrest exposes deep divisions over weapons and the government’s authority.",
+          "countries": [
+            "Lebanon"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/4a02681869b3bb1634b5344bb817d4d2"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Medicine access remains a concern in Yemen’s Taiz",
+          "summary": "Officials in Taiz said Houthi forces were preventing life-saving medicines from entering the besieged city. A local official said renewed fighting since August had killed 223 civilians.",
+          "why_it_matters": "Restricted supplies compound civilian suffering in a long-running war.",
+          "countries": [
+            "Yemen"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/bec382f82f7c4c127cb72b0f628f8e50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trade-markets",
+      "title": "Trade and Markets",
+      "description": "A trade reprieve coexists with tensions over advanced technology.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "United States and China extend trade truce through July",
+          "summary": "Washington and Beijing agreed to extend their trade truce for six months, until July 10, 2027, U.S. officials said.",
+          "why_it_matters": "The extension reduces immediate tariff uncertainty for the world’s two largest economies.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Chip restrictions threaten a new trade dispute",
+          "summary": "President Trump warned that legislation tightening restrictions on chip exports could provoke a trade war. Reuters reported that China was considering retaliatory rare-earth controls if the measure becomes law.",
+          "why_it_matters": "Advanced chips and critical minerals remain potential sources of disruption despite the wider trade truce.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://941theduke.com/2026/12/23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact/"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Asian shares rise after trade truce extension",
+          "summary": "Asian shares mostly advanced Thursday after U.S. stocks rose and the U.S.–China trade extension was announced, AP reported. Oil prices continued to fall.",
+          "why_it_matters": "The market response shows investors weighing reduced tariff risk alongside lingering geopolitical uncertainty.",
+          "countries": [
+            "China",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "public-health",
+      "title": "Public Health",
+      "description": "Outbreak responses remain uneven across central and eastern Africa.",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Kenya declares Ebola outbreak over",
+          "summary": "Kenya declared its Ebola outbreak over after 42 days without new infections following the last patient’s discharge. Two of its nine patients died.",
+          "why_it_matters": "The declaration marks progress in Kenya while the outbreak continues in neighboring Congo.",
+          "countries": [
+            "Kenya",
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/51f1f5f0ed9532fd320a9cd478c4eb03"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "WHO warns violence hampers Congo Ebola response",
+          "summary": "WHO chief Tedros Adhanom Ghebreyesus told AP that violence in eastern Congo is obstructing the Ebola response and could prolong the outbreak. Vaccine and treatment trials are underway.",
+          "why_it_matters": "Attacks on health workers and disrupted access make outbreak control harder.",
+          "countries": [
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/a08f1fecad8c97d1fa54ae8bb0b78ebc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "The government presents its fiscal plans to Parliament.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Government assumes responsibility for 2027 budget package",
+          "summary": "Romania’s government took responsibility before Parliament for the 2027 state budget, social insurance budget and fiscal ceilings. The prime minister set a deficit target of 5.3% of GDP for 2027.",
+          "why_it_matters": "The package shapes public spending and the country’s deficit-reduction path.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "AGERPRES",
+              "url": "https://agerpres.ro/politic/2026/12/23/video-live-update-guvernul-isi-angajeaza-raspunderea-in-parlament-pe-bugetul-de-stat-bugetul-asigura--1624953"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Selected discussions show public attention, not independent verification.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public discussion",
+          "headline": "WorldNews thread follows Ukraine strikes and ceasefire",
+          "summary": "A WorldNews live thread collects links and discussion about attacks on Ukrainian infrastructure and the holiday pause. Claims in comments vary and should be checked against reporting.",
+          "why_it_matters": "The thread illustrates sustained public attention to the war and its civilian impact.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yrjwwx/rworldnews_live_thread_russian_invasion_of/"
+            }
+          ]
+        },
+        {
+          "label": "Public discussion",
+          "headline": "Politics discussion turns to U.S.–China trade truce",
+          "summary": "A Reddit politics post shares reporting about the six-month extension of the U.S.–China trade truce, with comments discussing wider trade relations.",
+          "why_it_matters": "The discussion provides a small snapshot of reader interest; it is not evidence of representative opinion.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/politics/comments/1ys44pa/us_china_to_extend_trade_truce_by_six_months/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
