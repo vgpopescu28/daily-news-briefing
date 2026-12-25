@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-25",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-25T09:06:33+02:00",
+  "summary": {
+    "spotlight": "Ukraine’s Christmas truce faces competing allegations of violations. A deadly Pakistan bombing, flooding in Congo and U.S.–China chip tensions also shape the morning.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit discussions are public-attention signals, not independent verification or representative polling."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Ukraine and Russia trade accusations as Christmas truce takes hold",
+    "summary": "Both sides accused the other of violations during the two-day pause, although President Volodymyr Zelenskyy said Russia had halted long-range strikes. Ukrainian officials reported attacks on infrastructure in Kramatorsk.",
+    "why_it_matters": "The first of three planned holiday pauses is a limited test of whether fighting can be reduced.",
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/e3b92129ffc2db9cc4e56f2ef914c482"
+      }
+    ],
+    "category": "ukraine-war",
+    "tone": "ukraine"
+  },
+  "sections": [
+    {
+      "key": "south-asia",
+      "title": "South Asia",
+      "description": "Violence and political uncertainty are shaping the region.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Funeral bombing kills at least 27 in Pakistan",
+          "summary": "A suicide bomber struck mourners in Khyber Pakhtunkhwa on Thursday, killing at least 27 people and wounding about 20, police and rescuers said. The Pakistani Taliban denied involvement.",
+          "why_it_matters": "The attack exposes the continuing threat to civilians in the northwest.",
+          "countries": [
+            "Pakistan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Afghanistan claims retaliatory strike inside Pakistan",
+          "summary": "Afghanistan said it struck an alleged intelligence facility in Pakistan, which denied the claim. The UN mission said at least eight civilians were killed in earlier Pakistani airstrikes in Afghanistan.",
+          "why_it_matters": "Conflicting claims and cross-border attacks raise the risk of further escalation.",
+          "countries": [
+            "Afghanistan",
+            "Pakistan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/ff195714d5c2c966518d5d9cdf9238db"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Bangladesh braces for Hasina’s planned return",
+          "summary": "An aide said ousted former prime minister Sheikh Hasina intends to return from exile in India by Saturday night. She previously postponed a planned return amid political tensions.",
+          "why_it_matters": "Her potential return could intensify an already volatile political dispute.",
+          "countries": [
+            "Bangladesh",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/782193e60273326953ca2cadad1e4a23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Attacks and humanitarian needs persist over the holiday.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Israeli strikes continue in Gaza",
+          "summary": "Israeli strikes and shelling continued in Gaza, where the territory’s Health Ministry says at least 60 Palestinians have been killed since Prime Minister Gadi Eisenkot took office earlier this month.",
+          "why_it_matters": "Continuing violence compounds a severe humanitarian crisis.",
+          "countries": [
+            "Palestinian territories",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Strike targets Iran-backed militia vehicles in Iraq",
+          "summary": "A strike hit vehicles belonging to Kataib Hezbollah southwest of Baghdad shortly after a meeting of militia leaders, two Iraqi militia officials told AP.",
+          "why_it_matters": "The incident adds to the risk of regional escalation.",
+          "countries": [
+            "Iraq",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Two Indian sailors missing after tanker attack",
+          "summary": "India said two sailors were missing and three injured after an attack on a Nicaragua-flagged tanker off Oman. A separate projectile damaged a tugboat off the Omani coast, UK maritime authorities said.",
+          "why_it_matters": "Threats to shipping continue to endanger crews and commercial traffic.",
+          "countries": [
+            "Oman",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Bethlehem marks Christmas with cautious hope",
+          "summary": "Thousands gathered for Christmas celebrations in Bethlehem as the Gaza war and humanitarian suffering remained close to mind. The city had canceled celebrations for the first two years of the war.",
+          "why_it_matters": "The return of festivities offers a glimpse of community life amid continuing uncertainty.",
+          "countries": [
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/33ce245cdd17082c8544603ff3b6232a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "global-affairs",
+      "title": "Global Affairs",
+      "description": "Disasters and conflicts continue to put civilians at risk.",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Kinshasa floods kill at least 115",
+          "summary": "Days of heavy rain and flooding in Congo’s capital killed at least 115 people, authorities said Thursday. More than 5,600 households were affected and 12 people were reported missing.",
+          "why_it_matters": "The scale of the disaster underscores the city’s exposure to heavy rainfall.",
+          "countries": [
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Damascus taxi explosion kills at least three",
+          "summary": "A taxi exploded in the Syrian capital’s Mazzeh neighborhood, killing at least three people and wounding seven, state news agency SANA reported.",
+          "why_it_matters": "The blast highlights the fragility of security after years of civil war.",
+          "countries": [
+            "Syria"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "markets-tech",
+      "title": "Markets and Technology",
+      "description": "Chip policy and trade tensions meet holiday-thinned markets.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Trump says he will sign China chip restrictions",
+          "summary": "President Donald Trump said he would sign legislation further restricting China’s access to advanced U.S. computing chips, while using discretion allowed under the bill. Beijing criticized the legislation.",
+          "why_it_matters": "The decision could test the durability of the two countries’ trade truce.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Asian shares slip as chip policy clouds trade truce",
+          "summary": "Shares fell in Japan and China in holiday-thinned trading after the U.S. and China extended their trade truce to July 2027. News of planned U.S. chip restrictions weighed on sentiment.",
+          "why_it_matters": "Investors face competing signals from the tariff pause and technology controls.",
+          "countries": [
+            "Japan",
+            "China",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "OpenAI chief calls for stronger AI oversight",
+          "summary": "OpenAI CEO Sam Altman called for more comprehensive federal oversight and said his company had slowed the pace of capability improvements to focus on safety and security.",
+          "why_it_matters": "The proposal comes as policymakers and researchers debate how to govern increasingly capable systems.",
+          "countries": [
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Domestic fiscal policy remains in focus over the holidays.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Romanian government seeks swift budget measures",
+          "summary": "Prime Minister Luca Niculescu said the government chose a procedure assuming responsibility for its budget package to enable measures to take effect from January 1, Radio Romania reported.",
+          "why_it_matters": "The procedure accelerates fiscal decisions while bypassing ordinary parliamentary debate.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Radio Romania International",
+              "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-24-2026-update-id1098271.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Selected discussions show public attention, not representative opinion.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public attention",
+          "headline": "Reddit users question durability of Ukraine truce",
+          "summary": "A widely discussed r/worldnews post about alleged violations drew skeptical reactions to the holiday ceasefire. AP separately reported accusations from both sides and an absence of Russian long-range strikes according to Zelenskyy.",
+          "why_it_matters": "The discussion illustrates public concern about whether a temporary pause can hold.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yss656/russia_violates_ceasefire_zelensky_reports/"
+            }
+          ]
+        },
+        {
+          "label": "Public attention",
+          "headline": "Trade truce prompts Reddit debate",
+          "summary": "An r/news discussion focused on the extension of the U.S.–China trade truce and its implications for technology and trade. AP separately reported the extension and the new chip legislation.",
+          "why_it_matters": "The thread shows interest in the tension between trade stability and tighter technology controls.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/news/comments/1ysqod9/us_and_china_extend_trade_truce_by_6_months_in/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
