@@ -1,0 +1,348 @@
+{
+  "date": "2026-12-26",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-26T08:59:49+02:00",
+  "summary": {
+    "spotlight": "Missiles hit Kyiv after a brief Christmas truce expired, while Finland investigates a likely Russian missile in its airspace. Deadly disasters in Nigeria and Ecuador and Japan’s proposed defense buildup also shape the briefing.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit discussions signal public attention, not independent verification or representative polling."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Missiles strike Kyiv after Christmas ceasefire expires",
+    "summary": "Kyiv Mayor Vitali Klitschko said the capital came under missile attack shortly after the 48-hour Christmas ceasefire ended. During the pause, both sides accused each other of violations, while major long-range attacks had stopped.",
+    "why_it_matters": "The renewed attack underscores the fragility of the holiday pauses and the absence of a lasting peace agreement.",
+    "countries": [
+      "Ukraine",
+      "Russia"
+    ],
+    "sources": [
+      {
+        "name": "Reuters",
+        "url": "https://www.marketscreener.com/news/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-ce7959dbdd88f727"
+      }
+    ],
+    "category": "ukraine-war",
+    "tone": "ukraine"
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine and European Security",
+      "description": "The holiday pause ends amid continued risks to civilians and neighboring states.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Civilian deaths reported during the truce",
+          "summary": "Ukrainian officials reported two deaths in Donetsk and injuries in Kherson from Russian attacks, while Moscow and Kyiv each accused the other of ceasefire violations.",
+          "why_it_matters": "Front-line violence persisted even as large long-range strikes were paused.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Finland says downed object was likely Russian missile",
+          "summary": "Finnish President Alexander Stubb said an object shot down over Finland on December 23 was highly likely a Russian cruise missile; authorities said there was no current reason to believe Finland was deliberately targeted.",
+          "why_it_matters": "The incident shows how the war can threaten NATO airspace even without evidence of deliberate escalation.",
+          "countries": [
+            "Finland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Ground robots evacuate four Ukrainian civilians",
+          "summary": "Ukrainian troops used ground robots to bring four civilians out of a front-line village during a lull in fighting over Christmas.",
+          "why_it_matters": "The evacuation illustrates both the dangers facing trapped residents and the growing use of unmanned vehicles.",
+          "countries": [
+            "Ukraine"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b2e6060ae007352edc6ad246608eb213"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Attacks, hostage findings and humanitarian needs continue across the region.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Iraqi militia claims attack on US base in Kuwait",
+          "summary": "An Iran-backed Iraqi militia claimed it targeted a U.S. base in Kuwait after a strike on vehicles belonging to Kataib Hezbollah southwest of Baghdad, according to AP reporting.",
+          "why_it_matters": "The claim raises concern about spillover involving Iraqi armed groups and U.S. forces.",
+          "countries": [
+            "Iraq",
+            "Kuwait",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Israel says hostage likely died in its own airstrike",
+          "summary": "An Israeli military investigation concluded that hostage Tamir Nimrodi was likely killed by an Israeli airstrike in Gaza two days after his October 2023 abduction. The military said it did not know hostages were in the building at the time.",
+          "why_it_matters": "The finding adds to scrutiny of the dangers hostages faced during Israel’s military campaign.",
+          "countries": [
+            "Israel",
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Gaza children’s hospital faces generator failure",
+          "summary": "The Palestinian Health Ministry said the second main generator at Al-Rantisi children’s hospital stopped because of shortages of oil and maintenance filters; the first had already failed.",
+          "why_it_matters": "Power shortages put critical care at risk in a health system already strained by war.",
+          "countries": [
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Iran warns over Hormuz shipping if US strikes resume",
+          "summary": "An Iranian Revolutionary Guard spokesperson warned that renewed U.S. strikes could threaten oil transit through the Strait of Hormuz.",
+          "why_it_matters": "The warning highlights the vulnerability of a major route for global energy shipments.",
+          "countries": [
+            "Iran",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Asia and Diplomacy",
+      "description": "Security budgets and a planned summit shape the regional outlook.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Japan approves record defense budget proposal",
+          "summary": "Japan’s cabinet approved a proposed defense budget of more than 13.4 trillion yen for the coming fiscal year, with investment in drones and stealth strike capabilities.",
+          "why_it_matters": "The proposal marks a major step in Japan’s military buildup amid concern about China’s regional activity.",
+          "countries": [
+            "Japan",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/5587205315623281aa50101d5514ec9c"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Myanmar leader plans China visit ahead of peace conference",
+          "summary": "Myanmar’s military-backed leader Min Aung Hlaing is due to visit China from December 27 to 29 for a regional summit and talks, Reuters reported.",
+          "why_it_matters": "The visit underscores Beijing’s role as Myanmar’s military government pursues peace talks amid civil war.",
+          "countries": [
+            "Myanmar",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.streetinsider.com/Reuters/Myanmar%27s%2Bmilitary-backed%2Bleader%2Bto%2Bvisit%2BChina%2Bahead%2Bof%2Bpeace%2Bconference/27514803.html"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Japan investigates handling of military training death",
+          "summary": "Japan’s defense minister acknowledged communication failures as a special investigation examines an officer’s death during unofficial training and allegations of a cover-up.",
+          "why_it_matters": "The case could undermine public confidence as Japan seeks support for higher military spending.",
+          "countries": [
+            "Japan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/847c171aa2a96fb5233bd0955cd20d0e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "humanitarian",
+      "title": "Humanitarian and Weather",
+      "description": "Disasters and economic hardship have brought fresh loss of life.",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Nigeria charity gathering crush kills at least 19",
+          "summary": "Police said at least 19 people died in a crush at a Christmas charity event in southern Nigeria, where crowds had gathered to collect food and other items.",
+          "why_it_matters": "The disaster comes amid severe economic hardship and food insecurity.",
+          "countries": [
+            "Nigeria"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/68c1070deab91b557bd06b8da8a0c24f"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Ecuador landslides kill at least 17",
+          "summary": "Heavy rains triggered landslides in northern Ecuador, killing at least 17 people, the infrastructure minister said. Authorities deployed equipment and opened shelter for affected families.",
+          "why_it_matters": "The disaster adds to a national emergency linked to El Niño and severe rain.",
+          "countries": [
+            "Ecuador"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://wsau.com/2026/12/25/ecuador-landslides-triggered-by-heavy-rains-kill-17/"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Kinshasa flood death toll reaches at least 115",
+          "summary": "Congolese authorities reported at least 115 deaths after days of heavy rain flooded the capital, Kinshasa.",
+          "why_it_matters": "Poor drainage and settlement near rivers leave residents particularly exposed to flash floods.",
+          "countries": [
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/91d8e043e8760a68902b659ddaf03b6e"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Pope highlights children suffering in war",
+          "summary": "In his Christmas message, Pope Leo XIV drew attention to civilian suffering in Ukraine, insufficient aid in Gaza and the war in Sudan.",
+          "why_it_matters": "The appeal puts humanitarian needs across multiple conflicts in the international spotlight.",
+          "countries": [
+            "Vatican City",
+            "Ukraine",
+            "Palestinian territories",
+            "Sudan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "A holiday weather advisory affects several regions.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Romania faces rain, ice and mountain winds",
+          "summary": "Romania’s meteorological service issued a weather advisory through 8 p.m. on December 26 for rain, freezing rain, snow and strong winds in several regions.",
+          "why_it_matters": "Travelers should check current local warnings as conditions can change.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Informat.ro",
+              "url": "https://informat.ro/en/current-affairs/anm-bad-weather-christmas-strong-wind-bucharest-moldova-transylvania-153580"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trending-on-reddit",
+      "title": "Trending on Reddit",
+      "description": "Public discussions are signals of attention, not independent evidence.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public attention",
+          "headline": "Users discuss renewed Kyiv missile attacks",
+          "summary": "A worldnews thread drew strong reactions to reports of missiles targeting Kyiv after the holiday truce expired.",
+          "why_it_matters": "The discussion shows public attention to the ceasefire’s limits; the underlying event is reported separately by Reuters.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1ytmw0l/russia_launches_ballistic_missiles_at_kyiv/"
+            }
+          ]
+        },
+        {
+          "label": "Public attention",
+          "headline": "Finland missile incident prompts debate in Europe",
+          "summary": "A Reddit Europe thread discussed Finland’s identification of the object shot down in its airspace and possible security implications.",
+          "why_it_matters": "Commenters’ theories are not verified; Finnish officials say intent remains under investigation.",
+          "countries": [
+            "Finland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/europe/comments/1yt8j7g/president_stubb_says_that_the_target_that/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
