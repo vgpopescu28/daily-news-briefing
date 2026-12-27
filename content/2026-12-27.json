@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-27",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-27T08:58:25+02:00",
+  "summary": {
+    "spotlight": "Serbia votes after deadly factory blasts, while strikes resume in Ukraine and Israel targets a Hezbollah official near Beirut. Bangladesh faces a tense planned return by its ousted leader.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit discussions signal public attention, not independent verification or representative polling."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Serbia votes for president amid fallout from deadly factory blasts",
+    "summary": "Serbians are voting in a presidential election expected to favor a candidate backed by the student movement. The vote follows December 12 explosions at an explosives factory that killed 20 people and injured more than 1,700, according to AP.",
+    "why_it_matters": "The result will shape Serbia’s political transition while investigators examine the blasts and Western intelligence suspicions of Russian sabotage.",
+    "countries": [
+      "Serbia"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d"
+      }
+    ],
+    "category": "europe",
+    "tone": "diplomacy"
+  },
+  "sections": [
+    {
+      "key": "ukraine",
+      "title": "Ukraine and European Security",
+      "description": "The Christmas truce ends as diplomats preserve a security body’s leadership.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Kyiv hit after Christmas truce ends",
+          "summary": "Russian missile strikes killed one person and wounded more than a dozen in Kyiv after the Christmas ceasefire expired, Ukrainian authorities said.",
+          "why_it_matters": "The attack exposes the limits of temporary pauses as two further holiday ceasefires approach.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "OSCE resolves leadership deadlock",
+          "summary": "Diplomats said the OSCE Permanent Council agreed to recommend Norway, Azerbaijan, Austria and Armenia as chairs for 2027 through 2030, ending a stalemate.",
+          "why_it_matters": "The decision helps preserve an organization that could play a role in monitoring a future Ukraine ceasefire.",
+          "countries": [
+            "Norway",
+            "Azerbaijan",
+            "Austria",
+            "Armenia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/75d385b707df81de4d461bf59956687d"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Finland investigates possible airspace violation",
+          "summary": "Finland said a Russian military aircraft may have violated its airspace, days after it shot down an object believed to be a Russian missile.",
+          "why_it_matters": "The incidents underscore the risk of the Ukraine war spilling into NATO airspace.",
+          "countries": [
+            "Finland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Fighting and political tensions persist across Lebanon, Gaza and the wider region.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Israel strikes Hezbollah target near Beirut",
+          "summary": "Israel said it targeted a Hezbollah official in its first strike near the Lebanese capital in months. The Israeli military said it had informed and coordinated with US counterparts.",
+          "why_it_matters": "The strike adds to tensions around Hezbollah’s weapons and Lebanon’s fragile security.",
+          "countries": [
+            "Israel",
+            "Lebanon",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6258d868814cc80d84033723ce013083"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Israeli fire kills at least 10 people in Gaza",
+          "summary": "AP reported that Israeli fire killed at least 10 people in Gaza on Saturday as violence continued despite the October 2025 ceasefire.",
+          "why_it_matters": "Continuing casualties show the vulnerability of civilians and the fragility of the ceasefire.",
+          "countries": [
+            "Israel",
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Israeli protesters rally against new government",
+          "summary": "Thousands of Israelis gathered to protest Prime Minister Gadi Eisenkot’s government, AP reported. Eisenkot warned against incitement after earlier protests included violence and anti-Arab chants.",
+          "why_it_matters": "The demonstrations highlight domestic divisions as the new government confronts wars and security disputes.",
+          "countries": [
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Ethiopia rejects Sudan accusations over RSF",
+          "summary": "Ethiopia said it would prevent either side in Sudan’s war from using its territory as a launching pad or safe haven after Sudan accused it of supporting the paramilitary Rapid Support Forces.",
+          "why_it_matters": "The dispute risks widening regional tensions around Sudan’s devastating civil war.",
+          "countries": [
+            "Sudan",
+            "Ethiopia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "politics",
+      "title": "Politics and Diplomacy",
+      "description": "Elections, planned returns and international disputes are reshaping political choices.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Hasina plans return to Bangladesh on Monday",
+          "summary": "Ousted Bangladeshi leader Sheikh Hasina’s party said she would attempt to return from exile in India on Monday. She faces a death sentence after a tribunal convicted her over the killing of protesters in 2024.",
+          "why_it_matters": "Her planned return comes amid heightened political tensions and could test the government’s response.",
+          "countries": [
+            "Bangladesh",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Myanmar’s Christmas ceasefire gives way to planned talks",
+          "summary": "Myanmar’s military-backed leader announced a unilateral Christmas ceasefire ending Saturday and said preliminary peace talks were scheduled for December 28–30.",
+          "why_it_matters": "Any negotiations face the challenge of a civil war that followed the army’s 2021 takeover.",
+          "countries": [
+            "Myanmar"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c5b60b7011517c03617dc274fab1e07c"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "US lawmakers question possible Cuba military action",
+          "summary": "Republican Senator Bill Cassidy said a preemptive attack on Cuba should receive congressional approval absent an imminent threat, as discussion grew around potential US action.",
+          "why_it_matters": "The debate highlights unresolved questions over congressional authority and the risks of a new conflict.",
+          "countries": [
+            "United States",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "The Daily Beast",
+              "url": "https://www.thedailybeast.com/republican-senator-bill-cassidy-sounds-alarm-on-trumps-expected-cuba-strike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "title": "Environment and Health",
+      "description": "Cross-border pollution puts water supplies and mining practices under scrutiny.",
+      "tone": "environment",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Thailand acts on toxic runoff linked to rare-earth mines",
+          "summary": "Thai authorities are trying to curb pollution flowing from mining in neighboring Myanmar and Laos after reports of arsenic in water and abnormal fish, AP reported.",
+          "why_it_matters": "The problem connects the supply of materials used in modern technology with public health and cross-border water management.",
+          "countries": [
+            "Thailand",
+            "Myanmar",
+            "Laos"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/16e708a0d7e1bcabf9c05ebfcec880ce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Budget policy and Black Sea security remain in focus.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Romania’s 2027 budget targets a 5.3% deficit",
+          "summary": "Romania’s draft 2027 budget projects economic growth of 1.9% and a deficit of 5.3% of GDP, according to reporting on the finance ministry’s proposal.",
+          "why_it_matters": "The fiscal path matters for public spending and Romania’s effort to narrow its budget deficit.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Atlas News",
+              "url": "https://www.atlasnews.ro/agenda-strategica-atlas-news-21-27-decembrie-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Public discussions provide attention signals, not independent verification.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Ukraine live thread follows the holiday truce",
+          "summary": "A r/worldnews live thread continued to collect links and discussion about the war during the Christmas pause. Individual comments include unverified claims and opinions.",
+          "why_it_matters": "The thread shows continuing public interest; its claims should be checked against independent reporting.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yt2gkh/rworldnews_live_thread_russian_invasion_of/"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Reddit users discuss Gaza church video",
+          "summary": "A Reddit post shared AP video of the sound of a strike as worshippers left Christmas Eve Mass in Gaza City.",
+          "why_it_matters": "The discussion draws attention to civilian experiences, but the reactions are not representative polling.",
+          "countries": [
+            "Palestinian territories"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnewsvideo/comments/1yu6vgp/an_israeli_strike_is_heard_as_faithful_leave_a/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
