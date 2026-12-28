@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-28",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-28T09:00:20+02:00",
+  "summary": {
+    "spotlight": "Russian attacks have killed civilians across Ukraine as drones reach neighboring countries. Serbia’s student movement claims the presidency, while Sudan’s border dispute with Ethiopia deepens and Middle East tensions persist.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit is included as a public-attention signal; individual posts are not treated as verified reporting."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Russian strikes kill 12 as drones reach neighboring countries",
+    "summary": "Russian attacks killed 12 people across Ukraine on Sunday, local officials said. Poland and Moldova also reported drone crashes as fighting resumed after the Christmas pause.",
+    "why_it_matters": "Civilian deaths and incursions show the war’s continuing regional reach ahead of further planned holiday pauses.",
+    "countries": [
+      "Ukraine",
+      "Russia",
+      "Poland",
+      "Moldova"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+      }
+    ],
+    "category": "ukraine-war",
+    "tone": "ukraine"
+  },
+  "sections": [
+    {
+      "key": "ukraine-war",
+      "title": "Ukraine War",
+      "description": "Fighting resumes after a short holiday pause, with effects beyond Ukraine.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Airspace",
+          "headline": "Poland and Moldova report drone crashes",
+          "summary": "Polish officials said a drone that crashed in the southeast was likely Russian; Moldovan police reported a drone resembling a Russian Geran. The circumstances of individual incidents remain under investigation.",
+          "why_it_matters": "Cross-border incidents raise the risk of miscalculation and strain neighboring countries’ air defenses.",
+          "countries": [
+            "Poland",
+            "Moldova",
+            "Ukraine"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+            }
+          ]
+        },
+        {
+          "label": "Weapons",
+          "headline": "Kyiv reports a strike using domestically produced missiles",
+          "summary": "President Volodymyr Zelenskyy said Ukraine used several types of domestically produced missiles in an operation against Russia. His account could not independently establish the full effects.",
+          "why_it_matters": "Ukraine is trying to expand its own weapons production while foreign supplies remain crucial.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "title": "Europe and Elections",
+      "description": "Serbia’s political transition and European security are in focus.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "Election",
+          "headline": "Serbian student movement claims presidential victory",
+          "summary": "Serbia’s student movement said its candidate Radomir Saicic won Sunday’s presidential election. An early official tally from fewer than half of polling stations also showed him far ahead; full official results were pending.",
+          "why_it_matters": "The vote follows the student movement’s parliamentary victory and marks another step in Serbia’s political transition.",
+          "countries": [
+            "Serbia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d"
+            }
+          ]
+        },
+        {
+          "label": "Diplomacy",
+          "headline": "Kosovo dispute awaits Serbia’s incoming leadership",
+          "summary": "Serbia’s student-backed leaders inherit a difficult relationship with Kosovo, whose independence Belgrade does not recognize. AP reports the issue remains a major challenge for the incoming government.",
+          "why_it_matters": "The unresolved dispute shapes stability and European integration across the western Balkans.",
+          "countries": [
+            "Serbia",
+            "Kosovo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6ae4a3520af9a8aaa34751d4d660ae86"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Protests, military strikes and civilian harm continue across the region.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Israel",
+          "headline": "Israeli prime minister responds to violent protests",
+          "summary": "Prime Minister Gadi Eisenkot said violence would not be tolerated after an anti-government protest in Tel Aviv descended into clashes. The demonstrations reflect intense opposition to the new government.",
+          "why_it_matters": "Domestic political divisions are intensifying while Israel faces several regional security crises.",
+          "countries": [
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/06b9ffa293c44917b64384025629e09f"
+            }
+          ]
+        },
+        {
+          "label": "Lebanon",
+          "headline": "Israeli strike targets Hezbollah military leader near Beirut",
+          "summary": "Israel said it struck a senior Hezbollah military figure near Beirut on Saturday. The attack came as Hezbollah supporters resumed roadblocks over government moves against the group.",
+          "why_it_matters": "The strike and domestic confrontation threaten renewed escalation in a country already badly damaged by war.",
+          "countries": [
+            "Lebanon",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/6258d868814cc80d84033723ce013083"
+            }
+          ]
+        },
+        {
+          "label": "Gaza",
+          "headline": "Israeli fire kills Palestinians despite ceasefire",
+          "summary": "Gaza health officials said at least 10 people were killed by Israeli fire in incidents reported Sunday. AP says deadly strikes have continued despite the October 2025 ceasefire.",
+          "why_it_matters": "Continued casualties underscore the fragility of the ceasefire and the dangers facing civilians.",
+          "countries": [
+            "Palestinian territories",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+            }
+          ]
+        },
+        {
+          "label": "Iraq",
+          "headline": "Militia claims attack on US base in Kuwait",
+          "summary": "Iraq’s Kataib Hezbollah said it targeted a US base in Kuwait in retaliation for US strikes. The group’s statement claimed success, but the result was not independently established in the report.",
+          "why_it_matters": "Militia attacks and reprisals risk drawing Iraq and its neighbors deeper into regional fighting.",
+          "countries": [
+            "Iraq",
+            "Kuwait",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3fca42eebe76f34017d905e028e1c84a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa",
+      "description": "Sudan’s war is placing new pressure on its eastern border.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Sudan",
+          "headline": "Sudan calls Ethiopia an aggressor as border fighting displaces thousands",
+          "summary": "Sudan’s security council accused Ethiopia of supporting attacks linked to the RSF and declared it an aggressor state. An Ethiopian adviser denied that the latest RSF attack was launched from Ethiopian territory.",
+          "why_it_matters": "The dispute risks widening Sudan’s civil war and complicating efforts to protect displaced civilians.",
+          "countries": [
+            "Sudan",
+            "Ethiopia"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+            }
+          ]
+        },
+        {
+          "label": "Displacement",
+          "headline": "Thousands flee fighting around Gallabat",
+          "summary": "The UN migration agency estimated that 4,975 people fled Sudan’s border town of Gallabat on Friday. The army and RSF gave conflicting accounts of control over the area.",
+          "why_it_matters": "New displacement adds to a humanitarian emergency in a region already struggling to provide aid.",
+          "countries": [
+            "Sudan",
+            "Ethiopia"
+          ],
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy-tech",
+      "title": "Economy and Technology",
+      "description": "Chip restrictions and energy prices shape a quiet holiday trading week.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "Technology",
+          "headline": "US chip export restrictions set to become law",
+          "summary": "President Donald Trump said he would not sign a congressional export-control bill but would let it become law. AP reports that the measure includes tighter rules for advanced chips and is due to take effect on January 1.",
+          "why_it_matters": "The bipartisan measure could reshape access to advanced US technology and deepen trade friction with China.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            }
+          ]
+        },
+        {
+          "label": "Markets",
+          "headline": "Asian shares slip as oil edges higher",
+          "summary": "Asian equities and US futures fell Monday while oil prices rose, AP reported. Technology shares faced pressure as investors assessed the coming US chip controls.",
+          "why_it_matters": "The moves show how technology policy and geopolitical energy risks remain important to markets.",
+          "countries": [
+            "United States",
+            "China",
+            "Japan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Asia",
+      "description": "Justice and political tensions remain in view.",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "Japan",
+          "headline": "Japan executes two people on death row",
+          "summary": "Japanese officials said two death-row inmates were executed Monday, including the man convicted of the 2016 killings at a care facility near Tokyo. The case renewed attention to Japan’s use of capital punishment.",
+          "why_it_matters": "The executions come amid calls for greater transparency and abolition of the death penalty.",
+          "countries": [
+            "Japan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/65c75528a514399b8cda1f1f2468a556"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Security on the Black Sea border remains a domestic priority.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Defense",
+          "headline": "Romania’s defense minister visits Tulcea and Sulina",
+          "summary": "Romania’s defense ministry said Minister Ștefan-Radu Oprea visited the military port of Tulcea and the Sulina landing lighthouse on Sunday. The visit took place in the Danube Delta near the Ukrainian border.",
+          "why_it_matters": "Romania’s eastern border and Black Sea infrastructure remain important to its security posture.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Romanian Ministry of National Defence",
+              "url": "https://armed.mapn.ro/4817_evenimente-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Online discussions illustrate public attention, not verified evidence.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public discussion",
+          "headline": "Ukraine live thread debates the holiday ceasefire",
+          "summary": "A Reddit world-news live thread discussed the Christmas pause, the return of strikes and Finland’s report of a Russian missile. Individual comments and battlefield claims are unverified.",
+          "why_it_matters": "The discussion shows public interest in whether short pauses reduce danger and how the war affects neighboring countries.",
+          "countries": [
+            "Ukraine",
+            "Finland"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yt2gkh/rworldnews_live_thread_russian_invasion_of/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
