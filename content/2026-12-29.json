@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-29",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-29T08:57:20+02:00",
+  "summary": {
+    "spotlight": "The U.S. strike on Cuba has led Havana to sever diplomatic ties. Ukraine faces fresh attacks, Yemen reports a deadly market strike, and Serbia’s election results confirm a student-backed victory.",
+    "market_mood": "Mixed",
+    "reader_note": "Reddit posts show public attention and are not independently verified reporting."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "U.S. strikes Cuba, prompting a diplomatic rupture",
+    "summary": "The United States struck a Cuban naval shipyard, saying it targeted drone and missile capabilities. Havana condemned the attack and severed diplomatic relations with Washington.",
+    "why_it_matters": "The strike opens a dangerous new confrontation in the Caribbean, with further escalation and regional diplomacy in question.",
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/31f06da8fbbb543007301cf1b18bf8d1"
+      }
+    ],
+    "category": "cuba",
+    "tone": "conflict"
+  },
+  "sections": [
+    {
+      "key": "cuba",
+      "title": "Cuba and the United States",
+      "description": "The strike has triggered a diplomatic and political confrontation.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Congress",
+          "headline": "Democrats plan to challenge presidential war powers",
+          "summary": "Incoming Democratic congressional leaders said they would seek to restrain further action against Cuba. Some lawmakers said intelligence briefings had not shown an imminent threat.",
+          "why_it_matters": "The incoming Congress faces an early test of its ability to influence military decisions.",
+          "countries": [
+            "United States",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/da87cb60597ba79caf5ae149faf7d02a"
+            }
+          ]
+        },
+        {
+          "label": "Assessment",
+          "headline": "Experts question the threat from Cuban drones",
+          "summary": "The administration described Cuban drone capabilities as a security concern, but experts interviewed by AP questioned how serious a military threat the equipment represented.",
+          "why_it_matters": "The evidence behind the attack is central to the debate over its justification and consequences.",
+          "countries": [
+            "United States",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/73cf69a21ae3bad1cfb95375d74a3c40"
+            }
+          ]
+        },
+        {
+          "label": "Civilians",
+          "headline": "Havana residents face uncertainty after explosions",
+          "summary": "Residents described fear and uncertainty after explosions near Havana; Cuba ordered U.S. diplomats to leave.",
+          "why_it_matters": "Civilians must navigate the possibility of further attacks alongside the island’s existing economic hardship.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3813a6de639fe5142eaefd3fbf73dca5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukraine",
+      "title": "Ukraine and European Security",
+      "description": "Attacks continue ahead of another planned holiday pause.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "Airstrikes",
+          "headline": "Russian strikes kill four and cause blackouts in Ukraine",
+          "summary": "Russian attacks killed four people in Zaporizhzhia and the Zhytomyr region on Monday, officials said, while Kyiv experienced power cuts.",
+          "why_it_matters": "The attacks underscore the danger to civilians and infrastructure before the next planned ceasefire.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+            }
+          ]
+        },
+        {
+          "label": "Airspace",
+          "headline": "Putin tells Finland missile incursion was accidental",
+          "summary": "Finland’s president said Vladimir Putin attributed a Russian missile’s crossing into Finnish airspace last week to a technical malfunction. Finland shot the missile down.",
+          "why_it_matters": "The episode shows how Russia’s war in Ukraine can create security incidents involving NATO territory.",
+          "countries": [
+            "Finland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+            }
+          ]
+        },
+        {
+          "label": "Election",
+          "headline": "Near-complete Serbian tally confirms student candidate’s victory",
+          "summary": "Radomir Saicic won 84.7% of the vote in Serbia’s presidential election according to a near-complete official tally. Turnout was about one-third and the former ruling party boycotted the vote.",
+          "why_it_matters": "The result strengthens the student movement as it prepares to form a government after its parliamentary victory.",
+          "countries": [
+            "Serbia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/99d4d34c95b6f22140acd264265b77ca"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East",
+      "description": "Civilian casualties and disputed responsibility remain central to the region’s conflicts.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "Yemen",
+          "headline": "Market strike kills at least 12 as sides trade blame",
+          "summary": "Yemen’s Houthis said at least 12 people died in a market strike in Taiz province. The Houthis blamed Saudi Arabia, while the Saudi-backed Yemeni government blamed the rebels; AP could not independently verify either account.",
+          "why_it_matters": "The attack highlights the danger to civilians as fighting around Taiz continues.",
+          "countries": [
+            "Yemen",
+            "Saudi Arabia"
+          ],
+          "sources": [
+            {
+              "name": "AP via WSOC",
+              "url": "https://cmg-cmg-tv-10030-prod.web.arc-cdn.net/news/world/12-killed-airstrike/U7OO5YRK3AZWZCNF6LZZ7AEUZQ/"
+            }
+          ]
+        },
+        {
+          "label": "Gaza",
+          "headline": "Gaza health ministry says war deaths reach 75,000",
+          "summary": "Gaza’s Health Ministry said the death toll from the Israel-Hamas war reached 75,000 as Israeli military operations continued despite a fragile ceasefire.",
+          "why_it_matters": "The reported toll illustrates the scale of the humanitarian crisis and continuing violence.",
+          "countries": [
+            "Palestinian territories",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+            }
+          ]
+        },
+        {
+          "label": "Diplomacy",
+          "headline": "Iran says it received a message from Washington",
+          "summary": "Iran said it received a U.S. message after reports of a letter proposing direct negotiations, according to AFP reporting.",
+          "why_it_matters": "Renewed contact could matter for escalation risks, although a negotiating breakthrough is not established.",
+          "countries": [
+            "Iran",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AFP via Global New Light of Myanmar",
+              "url": "https://www.moi.gov.mm/nlm/sites/default/files/newspaper-pdf/2026-12/29_Dec_26_gnlm%20.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa and Health",
+      "description": "A border dispute and an epidemic put civilians at risk.",
+      "tone": "policy",
+      "stories": [
+        {
+          "label": "Border",
+          "headline": "Sudan accuses Ethiopia over cross-border attacks",
+          "summary": "Sudan declared Ethiopia an aggressor state after accusing it of allowing attacks across the border; Ethiopia rejected the allegations. The African Union and regional bloc IGAD called for de-escalation.",
+          "why_it_matters": "The dispute risks widening Sudan’s civil war and threatening displaced communities near the frontier.",
+          "countries": [
+            "Sudan",
+            "Ethiopia"
+          ],
+          "sources": [
+            {
+              "name": "Nile Intel",
+              "url": "https://www.nileintel.com/news?story=un-2230-civilian-deaths-in-sudan-in-10-months-most-from-drone-strikes"
+            }
+          ]
+        },
+        {
+          "label": "Ebola",
+          "headline": "Congo reports more than 14,000 confirmed Ebola cases",
+          "summary": "Congo’s Health Ministry reported 14,001 cases and 7,066 deaths in the outbreak as of Sunday. Violence and community mistrust have hindered the response.",
+          "why_it_matters": "The Bundibugyo outbreak has no approved vaccine or specific treatment, although trials are underway.",
+          "countries": [
+            "Democratic Republic of the Congo"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/340a0d0c71874f7caeff21def06ea418"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "technology",
+      "title": "Technology and Trade",
+      "description": "Chip controls could reshape international technology supply chains.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "Semiconductors",
+          "headline": "New U.S. chip export controls approach",
+          "summary": "Sweeping U.S. semiconductor export controls are due to take effect on January 1, raising concerns about China’s access to advanced chips and equipment.",
+          "why_it_matters": "The measures could strain U.S.-China relations and affect suppliers throughout the chip industry.",
+          "countries": [
+            "United States",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/46ae492ad0c609810f270a41f8b913cd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "romania",
+      "title": "Romania",
+      "description": "Budget politics and a seasonal tradition lead the domestic scan.",
+      "tone": "romania",
+      "stories": [
+        {
+          "label": "Budget",
+          "headline": "Romania’s top court is due to examine budget challenge",
+          "summary": "The Constitutional Court is due Tuesday to review AUR’s challenge to the procedure used by the government to adopt the 2027 budget, Radio Romania reported.",
+          "why_it_matters": "The challenge could affect the timetable for a budget adopted through a government confidence procedure.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "Radio Romania",
+              "url": "https://www.romania-actualitati.ro/news-in-english/grindeanu-calls-aur-s-constitutional-court-challenge-to-budget-an-act-of-political-irresponsibility-id239734.html"
+            }
+          ]
+        },
+        {
+          "label": "Tradition",
+          "headline": "Dancing bears return to northeastern Romania",
+          "summary": "Participants in bearskins danced through Moinesti as part of the region’s annual New Year tradition, AP reported.",
+          "why_it_matters": "The festival connects local communities and returning diaspora families with an enduring cultural ritual.",
+          "countries": [
+            "Romania"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/77b2cdf1e9791443acd477a28df6fafa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Posts illustrate public attention, not representative opinion or independently verified evidence.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public discussion",
+          "headline": "Cuba strike sparks discussion on r/worldnews",
+          "summary": "A widely discussed thread about Cuba’s condemnation of the U.S. strike drew comments on military escalation and congressional oversight. Individual views are not evidence of broader public opinion.",
+          "why_it_matters": "The discussion shows the scale and themes of online attention to the attack.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Reddit; AP reporting linked in lead",
+              "url": "https://www.reddit.com/r/worldnews/comments/1yvlc4c/cuba_denounces_us_strikes_as_completely/"
+            }
+          ]
+        },
+        {
+          "label": "Local perspective",
+          "headline": "A Havana resident shares post-strike footage",
+          "summary": "A post in r/cuba described conditions in Havana after the attack and shared video said to be filmed locally. The post and footage have not been independently verified.",
+          "why_it_matters": "First-person accounts can provide context for public discussion, but should be treated cautiously.",
+          "countries": [
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/cuba/comments/1yvpins/havana_after_the_overnight_strike_28th_december/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
