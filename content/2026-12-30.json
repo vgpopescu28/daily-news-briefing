@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-30",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-30T09:06:09+02:00",
+  "summary": {
+    "spotlight": "The U.S. strike on Cuba drew criticism at the United Nations as diplomats urged restraint. Ukraine prepared for a prisoner exchange and holiday pause while Yemen and the Strait of Hormuz remained dangerous.",
+    "market_mood": "Mixed",
+    "reader_note": "No Romania item met the freshness and significance threshold in this research pass. Reddit discussions reflect individual participants, not public opinion."
+  },
+  "featured_story": {
+    "headline": "U.S. faces UN criticism after strike on Cuba",
+    "summary": "The United States defended its strike on a Havana military facility at an emergency UN Security Council meeting. France and China were among countries urging against further attacks, and the council took no action.",
+    "why_it_matters": "The diplomatic split and the prospect of further U.S. action raise the risk of a wider crisis in the Caribbean.",
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/923b16829c5e6d42dd30a79a810ef895"
+      }
+    ],
+    "category": "cuba",
+    "tone": "diplomacy",
+    "label": "Top Story"
+  },
+  "sections": [
+    {
+      "key": "cuba",
+      "title": "Cuba and the United States",
+      "description": "The strike has brought diplomatic and security consequences.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "headline": "Cuba cuts diplomatic ties after Havana attack",
+          "summary": "Cuba says it is breaking diplomatic relations with Washington after the U.S. struck a naval shipyard in Havana. Washington says it targeted weapons that threatened the United States; Havana rejects that account.",
+          "why_it_matters": "The rupture leaves fewer direct channels for managing an escalating confrontation.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b5540521c7609e205c7ba5189b07be83"
+            }
+          ],
+          "label": "Cuba and the United States"
+        },
+        {
+          "headline": "U.S. partners offer to facilitate dialogue",
+          "summary": "Brazil, Canada and Mexico expressed willingness to support dialogue with Cuba and international partners after the U.S. attack.",
+          "why_it_matters": "Regional diplomacy could help limit escalation as Havana and Washington dispute the strike.",
+          "countries": [
+            "Brazil",
+            "Canada",
+            "Mexico",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/b5540521c7609e205c7ba5189b07be83"
+            }
+          ],
+          "label": "Cuba and the United States"
+        }
+      ]
+    },
+    {
+      "key": "ukraine",
+      "title": "Ukraine War",
+      "description": "A prisoner exchange and holiday pauses approach amid continued attacks.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "headline": "Russia and Ukraine plan further prisoner exchange",
+          "summary": "Officials say hundreds more prisoners of war are expected to be exchanged this week. A new holiday pause in fighting is planned around New Year, following a Christmas ceasefire.",
+          "why_it_matters": "The exchanges bring captives home even as a durable end to the war remains elusive.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+            }
+          ],
+          "label": "Ukraine War"
+        },
+        {
+          "headline": "Kyiv warns of major attack before ceasefire",
+          "summary": "Ukrainian officials warned that Russia could launch a major missile attack ahead of the upcoming holiday pause. Regional authorities said Russian attacks on Zaporizhzhia killed and wounded civilians on Tuesday.",
+          "why_it_matters": "The warning underscores the vulnerability of civilians before the planned interruption in fighting.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+            }
+          ],
+          "label": "Ukraine War"
+        },
+        {
+          "headline": "Poland identifies crashed drone as Russian",
+          "summary": "Polish Prime Minister Donald Tusk said intelligence services determined that a drone which crashed in Poland over the weekend was Russian, according to Polish news agency PAP.",
+          "why_it_matters": "Another incident involving a NATO member adds to concern about the war crossing borders.",
+          "countries": [
+            "Poland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+            }
+          ],
+          "label": "Ukraine War"
+        },
+        {
+          "headline": "Putin acknowledges missile entered Finland",
+          "summary": "Russian President Vladimir Putin said a Russian cruise missile crossed into Finland last week and described the incident as unintentional.",
+          "why_it_matters": "The incident has heightened attention to airspace security on NATO’s eastern flank.",
+          "countries": [
+            "Finland",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0623d819e8b66487020f87b498a89173"
+            }
+          ],
+          "label": "Ukraine War"
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East and Yemen",
+      "description": "Civilian casualties and maritime danger continue across the region.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "headline": "Yemen port strike reportedly kills 28",
+          "summary": "The Houthi-run health ministry said an attack in the Red Sea port city of Mokha killed at least 28 people and wounded others. The Saudi-backed government said it targets armed Houthis and denied targeting civilians.",
+          "why_it_matters": "The competing accounts come as intensified fighting threatens civilians and a strategic shipping corridor.",
+          "countries": [
+            "Yemen",
+            "Saudi Arabia"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/14fe687d9650df92c03f78dee0b45b84"
+            }
+          ],
+          "label": "Middle East and Yemen"
+        },
+        {
+          "headline": "Iran reports three tankers struck mines",
+          "summary": "Iranian state media reported that three oil tankers hit naval mines while attempting to transit the Strait of Hormuz. The reports cited the Revolutionary Guard; independent details remained limited.",
+          "why_it_matters": "The reported incidents illustrate the continuing risks to crews and energy shipments through the strait.",
+          "countries": [
+            "Iran",
+            "Oman"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/14fe687d9650df92c03f78dee0b45b84"
+            }
+          ],
+          "label": "Middle East and Yemen"
+        },
+        {
+          "headline": "Gaza health ministry reports continuing deaths",
+          "summary": "Gaza’s health ministry said 1,851 Palestinians had been killed since the October 2025 ceasefire began, as Israeli operations continued. AP also reported the death of a 10-year-old Palestinian in the latest violence.",
+          "why_it_matters": "Continued casualties show the fragility of the ceasefire and the dangers facing civilians.",
+          "countries": [
+            "Palestine",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/14fe687d9650df92c03f78dee0b45b84"
+            }
+          ],
+          "label": "Middle East and Yemen"
+        },
+        {
+          "headline": "U.S. says it destroyed suspected mine-laying drone",
+          "summary": "The U.S. military said it destroyed an Iranian unmanned vessel that officials believed was attempting to lay mines in the Strait of Hormuz.",
+          "why_it_matters": "Even as some oil shipments continue, mines threaten a major global energy route.",
+          "countries": [
+            "United States",
+            "Iran"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3e732799de30514f3e64668d156ed648"
+            }
+          ],
+          "label": "Middle East and Yemen"
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Politics and Humanitarian Crises",
+      "description": "Political standoffs and violence are putting communities under pressure.",
+      "tone": "policy",
+      "stories": [
+        {
+          "headline": "Bangladesh blocks Hasina’s attempted return",
+          "summary": "Bangladesh’s ousted former prime minister Sheikh Hasina was prevented from entering from India on Monday. She faces a death sentence over a deadly crackdown and her planned return has been accompanied by violence.",
+          "why_it_matters": "The standoff tests Bangladesh’s political stability and its relationship with India.",
+          "countries": [
+            "Bangladesh",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553"
+            }
+          ],
+          "label": "Politics and Humanitarian Crises"
+        },
+        {
+          "headline": "Sudan border fighting displaces thousands",
+          "summary": "The UN says thousands have fled fighting in Sudan’s eastern Gedaref state near the Ethiopian border. Sudan has accused Ethiopia of supporting cross-border attacks, an allegation Ethiopia denies.",
+          "why_it_matters": "The violence risks widening Sudan’s war and adding to an already severe displacement crisis.",
+          "countries": [
+            "Sudan",
+            "Ethiopia"
+          ],
+          "sources": [
+            {
+              "name": "AFP / Gulf Times",
+              "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/30/main-20261230-1-1798578777.pdf"
+            }
+          ],
+          "label": "Politics and Humanitarian Crises"
+        },
+        {
+          "headline": "Spain’s king nominates Feijóo to seek government",
+          "summary": "King Felipe VI nominated conservative leader Alberto Núñez Feijóo to try to form a government after consultations with party leaders following the general election.",
+          "why_it_matters": "The nomination begins the parliamentary test of whether he can assemble enough support to govern.",
+          "countries": [
+            "Spain"
+          ],
+          "sources": [
+            {
+              "name": "Reuters / Gulf Times",
+              "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/30/main-20261230-1-1798578777.pdf"
+            }
+          ],
+          "label": "Politics and Humanitarian Crises"
+        },
+        {
+          "headline": "South Sudan helicopter crash kills 15",
+          "summary": "South Sudan’s military said all 15 people aboard a helicopter died in a Christmas Day crash after it departed an area affected by recent violence. Community leaders said fighting in Tonj North had killed dozens and displaced residents.",
+          "why_it_matters": "The crash compounds a security and humanitarian emergency in the region.",
+          "countries": [
+            "South Sudan"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/8d81d097a5812f5a2069399f34bc0d43"
+            }
+          ],
+          "label": "Politics and Humanitarian Crises"
+        }
+      ]
+    },
+    {
+      "key": "markets",
+      "title": "Markets",
+      "description": "Investors face a year-end pullback in technology shares.",
+      "tone": "economy",
+      "stories": [
+        {
+          "headline": "Asian shares mixed after Wall Street technology selloff",
+          "summary": "Asian shares traded mixed on Wednesday following another decline in major U.S. technology stocks. Investors were awaiting minutes from the Federal Reserve’s December meeting.",
+          "why_it_matters": "Thin holiday trading and expectations for interest rates can amplify market moves.",
+          "countries": [
+            "United States",
+            "Japan",
+            "South Korea"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad"
+            }
+          ],
+          "label": "Markets"
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Selected discussions show public attention, not representative opinion.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "headline": "Reddit users discuss Cuba’s diplomatic rupture",
+          "summary": "A post in r/worldnewsvideo shared coverage of Cuba’s decision to sever ties with the United States, attracting discussion about the confrontation. AP separately reported the diplomatic fallout.",
+          "why_it_matters": "The thread is a snapshot of online attention; its comments are not independent verification.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/worldnewsvideo/comments/1yw27v3/cuban_foreign_minister_bruno_rodriguez_said_cuba/"
+            }
+          ],
+          "label": "Reddit discussion"
+        },
+        {
+          "headline": "Discussion thread tracks the Cuba crisis",
+          "summary": "A discussion thread in r/CombatFootage collected questions and reactions following the U.S. strike on Cuba. Participants debated the likelihood of further escalation.",
+          "why_it_matters": "The conversation illustrates public interest while speculation in the thread remains unverified.",
+          "countries": [
+            "United States",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/CombatFootage/comments/1yvgvea/uscuba_conflict_discussionquestion_thread_12282026/"
+            }
+          ],
+          "label": "Reddit discussion"
+        }
+      ]
+    }
+  ]
+}
