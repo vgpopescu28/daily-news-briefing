@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-31",
+  "edition_title": "Daily Global News Briefing",
+  "edition_kicker": "Morning Edition",
+  "edition_subtitle": "A concise scan of the day’s most important global signals.",
+  "generated_at": "2026-12-31T09:04:08+02:00",
+  "summary": {
+    "spotlight": "The U.S. strike on Cuba continues to draw scrutiny as Washington and Havana face calls for dialogue. Russia and Ukraine exchanged prisoners ahead of a holiday truce, while attacks on shipping and persistent inflation remain in focus.",
+    "market_mood": "Mixed",
+    "reader_note": "Romania is omitted because this research pass did not establish a sufficiently fresh, consequential domestic story. Reddit items are public discussion, not independent verification."
+  },
+  "featured_story": {
+    "label": "Top Story",
+    "headline": "Trump notifies Congress after U.S. strike on Cuba",
+    "summary": "President Donald Trump formally notified Congress of Monday’s airstrikes on a Havana naval shipyard, describing the operation as limited and tied to U.S. security. Cuba disputes the U.S. justification, and Washington has left further action possible.",
+    "why_it_matters": "The confrontation raises the risk of escalation and has provoked scrutiny of the administration’s legal and intelligence case.",
+    "countries": [
+      "United States",
+      "Cuba"
+    ],
+    "sources": [
+      {
+        "name": "AP",
+        "url": "https://apnews.com/article/b782ff947a267a61e2a59167f03ff15a"
+      }
+    ],
+    "category": "cuba",
+    "tone": "conflict"
+  },
+  "sections": [
+    {
+      "key": "cuba",
+      "title": "Cuba and the United States",
+      "description": "Diplomatic pressure and human consequences follow the U.S. strikes.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Rights groups report pressure on Cuban dissenters",
+          "summary": "Rights groups say Cuban authorities have detained, surveilled or intimidated activists and journalists after the U.S. strike. The groups fear a wider crackdown.",
+          "why_it_matters": "The confrontation is adding pressure on civil society amid an existing economic crisis.",
+          "countries": [
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/ec3bb2a75d9b41fbde1f9fb3eb6c10f6"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Pope calls for urgent U.S.–Cuba dialogue",
+          "summary": "Pope Leo XIV urged Washington and Havana to hold constructive talks and respect Cuban sovereignty after the strike. He said the welfare of Cubans should be central to any negotiations.",
+          "why_it_matters": "The Vatican has previously played a role in easing relations between the two countries.",
+          "countries": [
+            "Cuba",
+            "United States",
+            "Vatican City"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/9bccb4dea0beeb827ea956235acda35c"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Prediction-market bets draw scrutiny before Cuba strike",
+          "summary": "AP found unusual betting activity on a U.S. strike on Cuba before the operation. The news agency cautioned that only the platform has internal data needed to establish whether accounts belonged to new or existing users.",
+          "why_it_matters": "The activity renews questions about information advantages in geopolitical prediction markets.",
+          "countries": [
+            "United States",
+            "Cuba"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/72afd428d5618f0eb5aa1723fda773da"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ukraine",
+      "title": "Ukraine War",
+      "description": "A prisoner exchange proceeds alongside attacks and a temporary truce.",
+      "tone": "ukraine",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Russia and Ukraine exchange 700 prisoners",
+          "summary": "Russia and Ukraine each released 350 prisoners on Wednesday in an exchange in Belarus, officials said. The swap came after long-range attacks and ahead of a planned holiday ceasefire.",
+          "why_it_matters": "Prisoner returns offer humanitarian relief even as broader peace negotiations remain unresolved.",
+          "countries": [
+            "Ukraine",
+            "Russia",
+            "Belarus"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Fresh strikes precede New Year truce",
+          "summary": "Moscow and Kyiv reported attacks before the planned ceasefire, and Ukrainian authorities warned of incoming missiles. The two sides continue to accuse each other over the violence.",
+          "why_it_matters": "A short pause in fighting does not resolve the central disputes blocking a durable peace.",
+          "countries": [
+            "Ukraine",
+            "Russia"
+          ],
+          "sources": [
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Kremlin aide sees possible talks next month",
+          "summary": "Kremlin aide Yuri Ushakov said another round of U.S.-coordinated Russia–Ukraine talks could occur next month after a call between the Russian and U.S. presidents. No breakthrough has been announced.",
+          "why_it_matters": "The timing is tentative, and the main terms of a settlement remain contested.",
+          "countries": [
+            "Russia",
+            "Ukraine",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "The Standard",
+              "url": "https://www.thestandard.com.hk/news/article/352744/Morning-Recap-December-31-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "middle-east",
+      "title": "Middle East and Yemen",
+      "description": "Attacks on shipping and contested control of armed groups add to regional risks.",
+      "tone": "conflict",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Projectile hits tanker at Saudi refinery",
+          "summary": "An unidentified projectile struck a tanker at Saudi Arabia’s Jazan refinery, British maritime monitor UKMTO said. The crew was safe and no environmental impact was identified in its initial report.",
+          "why_it_matters": "The Red Sea route is important for energy exports as shipping also faces disruption near Hormuz.",
+          "countries": [
+            "Saudi Arabia",
+            "Yemen"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.streetinsider.com/Reuters/Saudi%2Bcivil%2Bdefence%2Blifts%2Bdanger%2Bwarning%2Bin%2BJazan%2Bafter%2BHouthi%2Bthreats/27524594.html"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Houthis claim attacks on Saudi sites",
+          "summary": "Yemen’s Houthis said they attacked four Saudi sites, including two ports, following renewed cross-border fighting. A Saudi-led coalition said a projectile landed in the Jazan region.",
+          "why_it_matters": "The claims signal continuing threats to infrastructure; individual impacts require independent confirmation.",
+          "countries": [
+            "Yemen",
+            "Saudi Arabia"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://ca.marketscreener.com/news/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats-ce7959d8dc8df521"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Iraq and militia ease tensions over weapons",
+          "summary": "Iraqi officials said an understanding would bring armed factions including Kataib Hezbollah into a commission under military control. The group has resisted giving up its weapons.",
+          "why_it_matters": "Implementation will test the state’s ability to control armed groups and contain regional spillover.",
+          "countries": [
+            "Iraq"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/999404c786b4b5a9c1024e670b6f3b65"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Gaza strike reported as death toll passes 75,000",
+          "summary": "Gaza health officials said an airstrike on an apartment in Bureij killed two people Wednesday. The territory’s health ministry says the Palestinian death toll since the war began has passed 75,000.",
+          "why_it_matters": "The continuing casualties underscore the fragility of the ceasefire and the humanitarian crisis.",
+          "countries": [
+            "Palestinian territories",
+            "Israel"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/3f071bcb9d946e62e5ffb7f6c6fe8bad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Global Politics and Security",
+      "description": "Political violence and institutional strains shape the year ahead.",
+      "tone": "diplomacy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Bangladesh launches security operation after unrest",
+          "summary": "Bangladesh deployed security agencies in a nationwide operation after former prime minister Sheikh Hasina’s failed return from India and deadly political violence. Reuters reports concerns about a broader crackdown on her supporters.",
+          "why_it_matters": "The operation could deepen divisions surrounding the banned Awami League.",
+          "countries": [
+            "Bangladesh",
+            "India"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://theprint.in/world/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return-from-india/3140046/?amp="
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Mozambique confirms attacks on religious communities",
+          "summary": "Mozambican authorities confirmed attacks on religious communities after church sources reported that 34 Christians were killed in a December 20 attack in Niassa. Authorities did not confirm the reported death toll.",
+          "why_it_matters": "The violence points to the reach of an insurgency that has displaced large numbers in northern Mozambique.",
+          "countries": [
+            "Mozambique"
+          ],
+          "sources": [
+            {
+              "name": "CBS News / AFP",
+              "url": "https://www.cbsnews.com/news/mozambique-confirms-attacks-reported-beheadings-christians/"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "UN enters new year with caretaker chief",
+          "summary": "The United Nations faces 2027 with a caretaker secretary-general after major powers failed to agree on a successor through 11 straw polls. The organization also faces deep financial pressures.",
+          "why_it_matters": "The leadership deadlock complicates diplomacy and reform at a time of multiple wars.",
+          "countries": [
+            "United States",
+            "Russia",
+            "China"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/beb1a6df4eab2ab4e82f7cd784f725e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Markets and Policy",
+      "description": "Inflation concerns and holiday trading set the economic backdrop.",
+      "tone": "economy",
+      "stories": [
+        {
+          "label": "News",
+          "headline": "Fed minutes point toward further rate increases",
+          "summary": "Minutes from the Federal Reserve’s December meeting show that almost all participants expected further increases under their baseline outlook. The Fed raised its target range to 4.00–4.25% at the meeting.",
+          "why_it_matters": "Persistent inflation and higher borrowing costs could shape the 2027 economy.",
+          "countries": [
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.marketscreener.com/news/fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern-ce7959d8d08cf422"
+            }
+          ]
+        },
+        {
+          "label": "News",
+          "headline": "Asian markets mixed in thin holiday trading",
+          "summary": "Tokyo and some other Asian markets were closed on New Year’s Eve, while Hong Kong and Shanghai gained in quiet trade. AP reported that recent U.S. market weakness followed uncertainty over technology stocks and Fed policy.",
+          "why_it_matters": "Thin trading can amplify price moves, while investors reassess interest-rate expectations.",
+          "countries": [
+            "Japan",
+            "China",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/98875c4d203d516faf7cc4cf894e86a2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reddit",
+      "title": "Trending on Reddit",
+      "description": "Discussion threads show public attention, not independently verified evidence.",
+      "tone": "reddit",
+      "stories": [
+        {
+          "label": "Public discussion",
+          "headline": "Cuba discussion focuses on escalation and uncertainty",
+          "summary": "A discussion thread about the U.S.–Cuba confrontation includes questions about the operation’s purpose and possible consequences. Commenters express conflicting views and speculation.",
+          "why_it_matters": "The thread illustrates public interest; its claims should not be treated as established facts.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/CombatFootage/comments/1yvgvea/uscuba_conflict_discussionquestion_thread_12282026/"
+            }
+          ]
+        },
+        {
+          "label": "Public discussion",
+          "headline": "Havana strike footage prompts debate in Cuba forum",
+          "summary": "A Reddit post sharing purported footage from Havana drew discussion about the strike and the evidence cited to justify it. The footage and individual comments were not independently verified for this briefing.",
+          "why_it_matters": "The discussion shows uncertainty among readers following a fast-moving story.",
+          "countries": [
+            "Cuba",
+            "United States"
+          ],
+          "sources": [
+            {
+              "name": "Reddit",
+              "url": "https://www.reddit.com/r/cuba/comments/1yvgj2z/visible_explosions_in_havana_cuba_from_us_air/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
